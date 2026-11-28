@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:35:59.339Z",
+  "updatedAt": "2026-11-28T23:42:35.219Z",
   "snapshots": [
     {
       "date": "2026-09-11",
@@ -10533,7 +10533,7 @@
     },
     {
       "date": "2026-11-28",
-      "capturedAt": "2026-11-28T17:35:59.339Z",
+      "capturedAt": "2026-11-28T23:42:35.219Z",
       "season": "2026-27",
       "standings": [
         {
@@ -10542,7 +10542,7 @@
           "position": 1,
           "played": 11,
           "points": 29,
-          "goalDifference": 20
+          "goalDifference": 22
         },
         {
           "code": "OPR",
@@ -10614,7 +10614,7 @@
           "position": 10,
           "played": 10,
           "points": 10,
-          "goalDifference": -8
+          "goalDifference": -10
         },
         {
           "code": "GDA",

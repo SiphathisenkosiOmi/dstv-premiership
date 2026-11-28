@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:35:59.339Z",
+  "generatedAt": "2026-11-28T23:42:35.219Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -54,7 +54,7 @@
   "coverage": {
     "teams": 16,
     "matchesKnown": 240,
-    "matchesPlayed": 77,
+    "matchesPlayed": 78,
     "matchesWithKickoff": 240,
     "upcomingWithoutKickoff": 0,
     "officialLogApplied": true,
@@ -91,9 +91,9 @@
       "won": 9,
       "drawn": 2,
       "lost": 0,
-      "goalsFor": 29,
-      "goalsAgainst": 9,
-      "goalDifference": 20,
+      "goalsFor": 32,
+      "goalsAgainst": 10,
+      "goalDifference": 22,
       "points": 29,
       "pointsAdjustment": 0,
       "note": null,
@@ -104,13 +104,6 @@
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Mamelodi%20Sundowns.png",
       "officialName": "Mamelodi Sundowns",
       "form": [
-        {
-          "outcome": "W",
-          "opponent": "Lamontville Golden Arrows",
-          "score": "2-1",
-          "date": "2026-09-06",
-          "home": false
-        },
         {
           "outcome": "W",
           "opponent": "Siwelele",
@@ -138,15 +131,22 @@
           "score": "4-1",
           "date": "2026-10-31",
           "home": true
+        },
+        {
+          "outcome": "W",
+          "opponent": "Kruger United",
+          "score": "5-1",
+          "date": "2026-11-28",
+          "home": false
         }
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Kruger United",
-        "home": false,
-        "date": "2026-11-28",
+        "opponent": "Polokwane City",
+        "home": true,
+        "date": "2026-12-05",
         "time": "18:00",
-        "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
+        "venue": "Loftus Versfeld Stadium, Pretoria",
         "certain": true
       }
     },
@@ -278,7 +278,7 @@
       "nextFixture": {
         "opponent": "Milford",
         "home": true,
-        "date": "2026-11-29",
+        "date": "2026-11-28",
         "time": "15:30",
         "venue": "Moses Mabhida Stadium, Durban",
         "certain": true
@@ -345,7 +345,7 @@
       "nextFixture": {
         "opponent": "AmaZulu",
         "home": false,
-        "date": "2026-11-29",
+        "date": "2026-11-28",
         "time": "15:30",
         "venue": "Moses Mabhida Stadium, Durban",
         "certain": true
@@ -694,9 +694,9 @@
       "won": 3,
       "drawn": 1,
       "lost": 6,
-      "goalsFor": 7,
-      "goalsAgainst": 15,
-      "goalDifference": -8,
+      "goalsFor": 8,
+      "goalsAgainst": 18,
+      "goalDifference": -10,
       "points": 10,
       "pointsAdjustment": 0,
       "note": null,
@@ -707,13 +707,6 @@
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Kruger%20United.png",
       "officialName": "Kruger United",
       "form": [
-        {
-          "outcome": "L",
-          "opponent": "Orlando Pirates",
-          "score": "0-4",
-          "date": "2026-09-01",
-          "home": true
-        },
         {
           "outcome": "W",
           "opponent": "TS Galaxy",
@@ -741,15 +734,22 @@
           "score": "3-1",
           "date": "2026-10-31",
           "home": true
+        },
+        {
+          "outcome": "L",
+          "opponent": "Mamelodi Sundowns",
+          "score": "1-5",
+          "date": "2026-11-28",
+          "home": true
         }
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Mamelodi Sundowns",
-        "home": true,
-        "date": "2026-11-28",
-        "time": "18:00",
-        "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
+        "opponent": "Lamontville Golden Arrows",
+        "home": false,
+        "date": "2026-12-05",
+        "time": "15:30",
+        "venue": "King Goodwill Zwelithini Stadium, Durban",
         "certain": true
       }
     },
@@ -2486,6 +2486,22 @@
       "note": null
     },
     {
+      "home": "AMA",
+      "away": "MIL",
+      "homeTeam": "AmaZulu",
+      "awayTeam": "Milford",
+      "homeScore": null,
+      "awayScore": null,
+      "played": false,
+      "round": 11,
+      "date": "2026-11-28",
+      "time": "15:30",
+      "venue": "Moses Mabhida Stadium, Durban",
+      "postponed": false,
+      "officialId": null,
+      "note": null
+    },
+    {
       "home": "CHP",
       "away": "KZC",
       "homeTeam": "Chippa United",
@@ -2506,31 +2522,15 @@
       "away": "MSU",
       "homeTeam": "Kruger United",
       "awayTeam": "Mamelodi Sundowns",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
+      "homeScore": 1,
+      "awayScore": 5,
+      "played": true,
       "round": null,
       "date": "2026-11-28",
       "time": "18:00",
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "postponed": false,
-      "officialId": null,
-      "note": null
-    },
-    {
-      "home": "AMA",
-      "away": "MIL",
-      "homeTeam": "AmaZulu",
-      "awayTeam": "Milford",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
-      "round": 11,
-      "date": "2026-11-29",
-      "time": "15:30",
-      "venue": "Moses Mabhida Stadium, Durban",
-      "postponed": false,
-      "officialId": null,
+      "officialId": "2674063",
       "note": null
     },
     {

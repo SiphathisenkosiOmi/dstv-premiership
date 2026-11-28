@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T07:54:59.672Z",
+  "generatedAt": "2026-11-28T17:35:59.339Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -54,7 +54,7 @@
   "coverage": {
     "teams": 16,
     "matchesKnown": 240,
-    "matchesPlayed": 76,
+    "matchesPlayed": 77,
     "matchesWithKickoff": 240,
     "upcomingWithoutKickoff": 0,
     "officialLogApplied": true,
@@ -84,87 +84,20 @@
   ],
   "standings": [
     {
-      "code": "OPR",
-      "team": "Orlando Pirates",
-      "article": "Orlando Pirates F.C.",
-      "played": 10,
-      "won": 9,
-      "drawn": 1,
-      "lost": 0,
-      "goalsFor": 23,
-      "goalsAgainst": 2,
-      "goalDifference": 21,
-      "points": 28,
-      "pointsAdjustment": 0,
-      "note": null,
-      "position": 1,
-      "zone": "CCL",
-      "zoneLabel": "Qualification for CAF Champions League",
-      "zoneColour": "#2ecc71",
-      "badge": "https://imageorigin.supersport.com/psl/clublogos/Orlando%20Pirates.png",
-      "officialName": "Orlando Pirates",
-      "form": [
-        {
-          "outcome": "W",
-          "opponent": "Durban City",
-          "score": "2-0",
-          "date": "2026-09-17",
-          "home": true
-        },
-        {
-          "outcome": "W",
-          "opponent": "Marumo Gallants",
-          "score": "2-0",
-          "date": "2026-09-20",
-          "home": false
-        },
-        {
-          "outcome": "W",
-          "opponent": "TS Galaxy",
-          "score": "3-0",
-          "date": "2026-10-13",
-          "home": true
-        },
-        {
-          "outcome": "W",
-          "opponent": "Kaizer Chiefs",
-          "score": "2-1",
-          "date": "2026-10-31",
-          "home": true
-        },
-        {
-          "outcome": "W",
-          "opponent": "Lamontville Golden Arrows",
-          "score": "2-0",
-          "date": "2026-11-24",
-          "home": true
-        }
-      ],
-      "formComplete": true,
-      "nextFixture": {
-        "opponent": "Stellenbosch",
-        "home": true,
-        "date": "2026-12-08",
-        "time": "19:30",
-        "venue": "Orlando Amstel Arena, Soweto",
-        "certain": true
-      }
-    },
-    {
       "code": "MSU",
       "team": "Mamelodi Sundowns",
       "article": "Mamelodi Sundowns F.C.",
-      "played": 10,
-      "won": 8,
+      "played": 11,
+      "won": 9,
       "drawn": 2,
       "lost": 0,
-      "goalsFor": 27,
+      "goalsFor": 29,
       "goalsAgainst": 9,
-      "goalDifference": 18,
-      "points": 26,
+      "goalDifference": 20,
+      "points": 29,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 2,
+      "position": 1,
       "zone": "CCL",
       "zoneLabel": "Qualification for CAF Champions League",
       "zoneColour": "#2ecc71",
@@ -214,6 +147,73 @@
         "date": "2026-11-28",
         "time": "18:00",
         "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
+        "certain": true
+      }
+    },
+    {
+      "code": "OPR",
+      "team": "Orlando Pirates",
+      "article": "Orlando Pirates F.C.",
+      "played": 10,
+      "won": 9,
+      "drawn": 1,
+      "lost": 0,
+      "goalsFor": 23,
+      "goalsAgainst": 2,
+      "goalDifference": 21,
+      "points": 28,
+      "pointsAdjustment": 0,
+      "note": null,
+      "position": 2,
+      "zone": "CCL",
+      "zoneLabel": "Qualification for CAF Champions League",
+      "zoneColour": "#2ecc71",
+      "badge": "https://imageorigin.supersport.com/psl/clublogos/Orlando%20Pirates.png",
+      "officialName": "Orlando Pirates",
+      "form": [
+        {
+          "outcome": "W",
+          "opponent": "Durban City",
+          "score": "2-0",
+          "date": "2026-09-17",
+          "home": true
+        },
+        {
+          "outcome": "W",
+          "opponent": "Marumo Gallants",
+          "score": "2-0",
+          "date": "2026-09-20",
+          "home": false
+        },
+        {
+          "outcome": "W",
+          "opponent": "TS Galaxy",
+          "score": "3-0",
+          "date": "2026-10-13",
+          "home": true
+        },
+        {
+          "outcome": "W",
+          "opponent": "Kaizer Chiefs",
+          "score": "2-1",
+          "date": "2026-10-31",
+          "home": true
+        },
+        {
+          "outcome": "W",
+          "opponent": "Lamontville Golden Arrows",
+          "score": "2-0",
+          "date": "2026-11-24",
+          "home": true
+        }
+      ],
+      "formComplete": true,
+      "nextFixture": {
+        "opponent": "Stellenbosch",
+        "home": true,
+        "date": "2026-12-08",
+        "time": "19:30",
+        "venue": "Orlando Amstel Arena, Soweto",
         "certain": true
       }
     },
@@ -278,7 +278,7 @@
       "nextFixture": {
         "opponent": "Milford",
         "home": true,
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "time": "15:30",
         "venue": "Moses Mabhida Stadium, Durban",
         "certain": true
@@ -345,7 +345,7 @@
       "nextFixture": {
         "opponent": "AmaZulu",
         "home": false,
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "time": "15:30",
         "venue": "Moses Mabhida Stadium, Durban",
         "certain": true
@@ -355,13 +355,13 @@
       "code": "KZC",
       "team": "Kaizer Chiefs",
       "article": "Kaizer Chiefs F.C.",
-      "played": 9,
+      "played": 10,
       "won": 3,
       "drawn": 5,
-      "lost": 1,
+      "lost": 2,
       "goalsFor": 14,
-      "goalsAgainst": 10,
-      "goalDifference": 4,
+      "goalsAgainst": 11,
+      "goalDifference": 3,
       "points": 14,
       "pointsAdjustment": 0,
       "note": null,
@@ -372,13 +372,6 @@
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Kaizer%20Chiefs.png",
       "officialName": "Kaizer Chiefs",
       "form": [
-        {
-          "outcome": "W",
-          "opponent": "Siwelele",
-          "score": "3-2",
-          "date": "2026-09-06",
-          "home": true
-        },
         {
           "outcome": "D",
           "opponent": "Polokwane City",
@@ -406,15 +399,22 @@
           "score": "1-2",
           "date": "2026-10-31",
           "home": false
+        },
+        {
+          "outcome": "L",
+          "opponent": "Chippa United",
+          "score": "0-1",
+          "date": "2026-11-28",
+          "home": false
         }
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Chippa United",
+        "opponent": "Milford",
         "home": false,
-        "date": "2026-11-28",
+        "date": "2026-12-05",
         "time": "15:30",
-        "venue": "Nelson Mandela Bay Stadium, Gqeberha",
+        "venue": "Chatsworth Stadium, Chatsworth",
         "certain": true
       }
     },
@@ -486,6 +486,73 @@
       }
     },
     {
+      "code": "CHP",
+      "team": "Chippa United",
+      "article": "Chippa United F.C.",
+      "played": 10,
+      "won": 3,
+      "drawn": 5,
+      "lost": 2,
+      "goalsFor": 7,
+      "goalsAgainst": 7,
+      "goalDifference": 0,
+      "points": 14,
+      "pointsAdjustment": 0,
+      "note": null,
+      "position": 7,
+      "zone": null,
+      "zoneLabel": null,
+      "zoneColour": null,
+      "badge": "https://imageorigin.supersport.com/psl/clublogos/Chippa%20United.png",
+      "officialName": "Chippa United",
+      "form": [
+        {
+          "outcome": "D",
+          "opponent": "Mamelodi Sundowns",
+          "score": "1-1",
+          "date": "2026-09-12",
+          "home": true
+        },
+        {
+          "outcome": "W",
+          "opponent": "TS Galaxy",
+          "score": "1-0",
+          "date": "2026-09-20",
+          "home": false
+        },
+        {
+          "outcome": "L",
+          "opponent": "Kruger United",
+          "score": "0-1",
+          "date": "2026-10-17",
+          "home": true
+        },
+        {
+          "outcome": "W",
+          "opponent": "Stellenbosch",
+          "score": "2-0",
+          "date": "2026-10-31",
+          "home": false
+        },
+        {
+          "outcome": "W",
+          "opponent": "Kaizer Chiefs",
+          "score": "1-0",
+          "date": "2026-11-28",
+          "home": true
+        }
+      ],
+      "formComplete": true,
+      "nextFixture": {
+        "opponent": "Marumo Gallants",
+        "home": false,
+        "date": "2026-12-04",
+        "time": "19:30",
+        "venue": "Royal Bafokeng Stadium, Rustenburg",
+        "certain": true
+      }
+    },
+    {
       "code": "STL",
       "team": "Stellenbosch",
       "article": "Stellenbosch F.C.",
@@ -499,7 +566,7 @@
       "points": 13,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 7,
+      "position": 8,
       "zone": null,
       "zoneLabel": null,
       "zoneColour": null,
@@ -549,73 +616,6 @@
         "date": "2026-12-08",
         "time": "19:30",
         "venue": "Orlando Amstel Arena, Soweto",
-        "certain": true
-      }
-    },
-    {
-      "code": "CHP",
-      "team": "Chippa United",
-      "article": "Chippa United F.C.",
-      "played": 9,
-      "won": 2,
-      "drawn": 5,
-      "lost": 2,
-      "goalsFor": 6,
-      "goalsAgainst": 7,
-      "goalDifference": -1,
-      "points": 11,
-      "pointsAdjustment": 0,
-      "note": null,
-      "position": 8,
-      "zone": null,
-      "zoneLabel": null,
-      "zoneColour": null,
-      "badge": "https://imageorigin.supersport.com/psl/clublogos/Chippa%20United.png",
-      "officialName": "Chippa United",
-      "form": [
-        {
-          "outcome": "D",
-          "opponent": "Milford",
-          "score": "0-0",
-          "date": "2026-09-05",
-          "home": true
-        },
-        {
-          "outcome": "D",
-          "opponent": "Mamelodi Sundowns",
-          "score": "1-1",
-          "date": "2026-09-12",
-          "home": true
-        },
-        {
-          "outcome": "W",
-          "opponent": "TS Galaxy",
-          "score": "1-0",
-          "date": "2026-09-20",
-          "home": false
-        },
-        {
-          "outcome": "L",
-          "opponent": "Kruger United",
-          "score": "0-1",
-          "date": "2026-10-17",
-          "home": true
-        },
-        {
-          "outcome": "W",
-          "opponent": "Stellenbosch",
-          "score": "2-0",
-          "date": "2026-10-31",
-          "home": false
-        }
-      ],
-      "formComplete": true,
-      "nextFixture": {
-        "opponent": "Kaizer Chiefs",
-        "home": true,
-        "date": "2026-11-28",
-        "time": "15:30",
-        "venue": "Nelson Mandela Bay Stadium, Gqeberha",
         "certain": true
       }
     },
@@ -690,13 +690,13 @@
       "code": "KRU",
       "team": "Kruger United",
       "article": "Kruger United F.C.",
-      "played": 9,
+      "played": 10,
       "won": 3,
       "drawn": 1,
-      "lost": 5,
+      "lost": 6,
       "goalsFor": 7,
-      "goalsAgainst": 13,
-      "goalDifference": -6,
+      "goalsAgainst": 15,
+      "goalDifference": -8,
       "points": 10,
       "pointsAdjustment": 0,
       "note": null,
@@ -2486,35 +2486,19 @@
       "note": null
     },
     {
-      "home": "AMA",
-      "away": "MIL",
-      "homeTeam": "AmaZulu",
-      "awayTeam": "Milford",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
-      "round": 11,
-      "date": "2026-11-28",
-      "time": "15:30",
-      "venue": "Moses Mabhida Stadium, Durban",
-      "postponed": false,
-      "officialId": null,
-      "note": null
-    },
-    {
       "home": "CHP",
       "away": "KZC",
       "homeTeam": "Chippa United",
       "awayTeam": "Kaizer Chiefs",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
+      "homeScore": 1,
+      "awayScore": 0,
+      "played": true,
       "round": 11,
       "date": "2026-11-28",
       "time": "15:30",
       "venue": "Nelson Mandela Bay Stadium, Gqeberha",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674061",
       "note": null
     },
     {
@@ -2529,6 +2513,22 @@
       "date": "2026-11-28",
       "time": "18:00",
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
+      "postponed": false,
+      "officialId": null,
+      "note": null
+    },
+    {
+      "home": "AMA",
+      "away": "MIL",
+      "homeTeam": "AmaZulu",
+      "awayTeam": "Milford",
+      "homeScore": null,
+      "awayScore": null,
+      "played": false,
+      "round": 11,
+      "date": "2026-11-29",
+      "time": "15:30",
+      "venue": "Moses Mabhida Stadium, Durban",
       "postponed": false,
       "officialId": null,
       "note": null

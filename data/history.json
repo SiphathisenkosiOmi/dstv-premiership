@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T07:54:59.672Z",
+  "updatedAt": "2026-11-28T17:35:59.339Z",
   "snapshots": [
     {
       "date": "2026-09-11",
@@ -10533,24 +10533,24 @@
     },
     {
       "date": "2026-11-28",
-      "capturedAt": "2026-11-28T07:54:59.672Z",
+      "capturedAt": "2026-11-28T17:35:59.339Z",
       "season": "2026-27",
       "standings": [
         {
+          "code": "MSU",
+          "team": "Mamelodi Sundowns",
+          "position": 1,
+          "played": 11,
+          "points": 29,
+          "goalDifference": 20
+        },
+        {
           "code": "OPR",
           "team": "Orlando Pirates",
-          "position": 1,
+          "position": 2,
           "played": 10,
           "points": 28,
           "goalDifference": 21
-        },
-        {
-          "code": "MSU",
-          "team": "Mamelodi Sundowns",
-          "position": 2,
-          "played": 10,
-          "points": 26,
-          "goalDifference": 18
         },
         {
           "code": "AMA",
@@ -10572,9 +10572,9 @@
           "code": "KZC",
           "team": "Kaizer Chiefs",
           "position": 5,
-          "played": 9,
+          "played": 10,
           "points": 14,
-          "goalDifference": 4
+          "goalDifference": 3
         },
         {
           "code": "SEK",
@@ -10585,20 +10585,20 @@
           "goalDifference": 0
         },
         {
-          "code": "STL",
-          "team": "Stellenbosch",
+          "code": "CHP",
+          "team": "Chippa United",
           "position": 7,
           "played": 10,
-          "points": 13,
+          "points": 14,
           "goalDifference": 0
         },
         {
-          "code": "CHP",
-          "team": "Chippa United",
+          "code": "STL",
+          "team": "Stellenbosch",
           "position": 8,
-          "played": 9,
-          "points": 11,
-          "goalDifference": -1
+          "played": 10,
+          "points": 13,
+          "goalDifference": 0
         },
         {
           "code": "DCI",
@@ -10612,9 +10612,9 @@
           "code": "KRU",
           "team": "Kruger United",
           "position": 10,
-          "played": 9,
+          "played": 10,
           "points": 10,
-          "goalDifference": -6
+          "goalDifference": -8
         },
         {
           "code": "GDA",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T23:42:35.219Z",
+  "generatedAt": "2026-11-29T07:34:16.985Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -32,7 +32,7 @@
       "name": "Wikipedia",
       "detail": "2026–27 South African Premiership",
       "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_South_African_Premiership",
-      "lastUpdated": "2026-11-24",
+      "lastUpdated": "2026-11-28",
       "available": true,
       "provides": [
         "full results grid",
@@ -276,11 +276,11 @@
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Milford",
-        "home": true,
-        "date": "2026-11-28",
-        "time": "15:30",
-        "venue": "Moses Mabhida Stadium, Durban",
+        "opponent": "Sekhukhune United",
+        "home": false,
+        "date": "2026-12-05",
+        "time": "18:00",
+        "venue": "Peter Mokaba Stadium, Polokwane",
         "certain": true
       }
     },
@@ -343,11 +343,11 @@
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "AmaZulu",
-        "home": false,
-        "date": "2026-11-28",
+        "opponent": "Kaizer Chiefs",
+        "home": true,
+        "date": "2026-12-05",
         "time": "15:30",
-        "venue": "Moses Mabhida Stadium, Durban",
+        "venue": "Chatsworth Stadium, Chatsworth",
         "certain": true
       }
     },

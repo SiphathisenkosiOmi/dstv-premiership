@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:54:51.797Z",
+  "generatedAt": "2026-11-30T00:21:54.869Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -54,7 +54,7 @@
   "coverage": {
     "teams": 16,
     "matchesKnown": 240,
-    "matchesPlayed": 79,
+    "matchesPlayed": 80,
     "matchesWithKickoff": 240,
     "upcomingWithoutKickoff": 0,
     "officialLogApplied": true,
@@ -374,13 +374,6 @@
       "form": [
         {
           "outcome": "D",
-          "opponent": "TS Galaxy",
-          "score": "0-0",
-          "date": "2026-09-05",
-          "home": true
-        },
-        {
-          "outcome": "D",
           "opponent": "Stellenbosch",
           "score": "1-1",
           "date": "2026-09-11",
@@ -406,13 +399,20 @@
           "score": "0-1",
           "date": "2026-10-31",
           "home": false
+        },
+        {
+          "outcome": "D",
+          "opponent": "Siwelele",
+          "score": "0-0",
+          "date": "2026-11-29",
+          "home": true
         }
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Siwelele",
+        "opponent": "AmaZulu",
         "home": true,
-        "date": "2026-11-29",
+        "date": "2026-12-05",
         "time": "18:00",
         "venue": "Peter Mokaba Stadium, Polokwane",
         "certain": true
@@ -977,13 +977,6 @@
       "form": [
         {
           "outcome": "L",
-          "opponent": "Kaizer Chiefs",
-          "score": "2-3",
-          "date": "2026-09-06",
-          "home": false
-        },
-        {
-          "outcome": "L",
           "opponent": "Mamelodi Sundowns",
           "score": "0-3",
           "date": "2026-09-09",
@@ -1009,15 +1002,22 @@
           "score": "2-3",
           "date": "2026-10-30",
           "home": false
+        },
+        {
+          "outcome": "D",
+          "opponent": "Sekhukhune United",
+          "score": "0-0",
+          "date": "2026-11-29",
+          "home": false
         }
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Sekhukhune United",
-        "home": false,
-        "date": "2026-11-29",
-        "time": "18:00",
-        "venue": "Peter Mokaba Stadium, Polokwane",
+        "opponent": "Durban City",
+        "home": true,
+        "date": "2026-12-06",
+        "time": "15:30",
+        "venue": "Dr Molemela Stadium, Bloemfontein",
         "certain": true
       }
     },
@@ -2554,15 +2554,15 @@
       "away": "SIW",
       "homeTeam": "Sekhukhune United",
       "awayTeam": "Siwelele",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "played": true,
       "round": null,
       "date": "2026-11-29",
       "time": "18:00",
       "venue": "Peter Mokaba Stadium, Polokwane",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674064",
       "note": null
     },
     {

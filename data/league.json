@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:49:32.166Z",
+  "generatedAt": "2026-12-02T02:44:58.430Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -2486,22 +2486,6 @@
       "note": null
     },
     {
-      "home": "AMA",
-      "away": "MIL",
-      "homeTeam": "AmaZulu",
-      "awayTeam": "Milford",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
-      "round": 11,
-      "date": "2026-11-28",
-      "time": "15:30",
-      "venue": "Moses Mabhida Stadium, Durban",
-      "postponed": false,
-      "officialId": null,
-      "note": null
-    },
-    {
       "home": "CHP",
       "away": "KZC",
       "homeTeam": "Chippa United",
@@ -2689,6 +2673,22 @@
       "date": "2026-12-08",
       "time": "19:30",
       "venue": "Orlando Amstel Arena, Soweto",
+      "postponed": false,
+      "officialId": null,
+      "note": null
+    },
+    {
+      "home": "AMA",
+      "away": "MIL",
+      "homeTeam": "AmaZulu",
+      "awayTeam": "Milford",
+      "homeScore": null,
+      "awayScore": null,
+      "played": false,
+      "round": 11,
+      "date": "2026-12-09",
+      "time": "19:30",
+      "venue": "Chatsworth Stadium, Chatsworth",
       "postponed": false,
       "officialId": null,
       "note": null

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:44:58.430Z",
+  "generatedAt": "2026-12-03T02:26:53.743Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -680,8 +680,8 @@
       "nextFixture": {
         "opponent": "Siwelele",
         "home": false,
-        "date": "2026-12-06",
-        "time": "15:30",
+        "date": "2026-12-08",
+        "time": "19:30",
         "venue": "Dr Molemela Stadium, Bloemfontein",
         "certain": true
       }
@@ -1015,8 +1015,8 @@
       "nextFixture": {
         "opponent": "Durban City",
         "home": true,
-        "date": "2026-12-06",
-        "time": "15:30",
+        "date": "2026-12-08",
+        "time": "19:30",
         "venue": "Dr Molemela Stadium, Bloemfontein",
         "certain": true
       }
@@ -2630,22 +2630,6 @@
       "note": null
     },
     {
-      "home": "SIW",
-      "away": "DCI",
-      "homeTeam": "Siwelele",
-      "awayTeam": "Durban City",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
-      "round": null,
-      "date": "2026-12-06",
-      "time": "15:30",
-      "venue": "Dr Molemela Stadium, Bloemfontein",
-      "postponed": false,
-      "officialId": null,
-      "note": null
-    },
-    {
       "home": "TSG",
       "away": "RBA",
       "homeTeam": "TS Galaxy",
@@ -2673,6 +2657,22 @@
       "date": "2026-12-08",
       "time": "19:30",
       "venue": "Orlando Amstel Arena, Soweto",
+      "postponed": false,
+      "officialId": null,
+      "note": null
+    },
+    {
+      "home": "SIW",
+      "away": "DCI",
+      "homeTeam": "Siwelele",
+      "awayTeam": "Durban City",
+      "homeScore": null,
+      "awayScore": null,
+      "played": false,
+      "round": null,
+      "date": "2026-12-08",
+      "time": "19:30",
+      "venue": "Dr Molemela Stadium, Bloemfontein",
       "postponed": false,
       "officialId": null,
       "note": null
@@ -2736,7 +2736,7 @@
       "round": 13,
       "date": "2026-12-15",
       "time": "19:30",
-      "venue": "Royal Bafokeng Stadium, Rustenburg",
+      "venue": "Moses Mabhida Stadium, Durban",
       "postponed": false,
       "officialId": null,
       "note": null
@@ -2822,22 +2822,6 @@
       "note": null
     },
     {
-      "home": "STL",
-      "away": "MSU",
-      "homeTeam": "Stellenbosch",
-      "awayTeam": "Mamelodi Sundowns",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
-      "round": 14,
-      "date": "2026-12-18",
-      "time": "19:30",
-      "venue": "DHL Cape Town Stadium, Cape Town",
-      "postponed": false,
-      "officialId": null,
-      "note": null
-    },
-    {
       "home": "MGA",
       "away": "KZC",
       "homeTeam": "Marumo Gallants",
@@ -2886,6 +2870,22 @@
       "note": null
     },
     {
+      "home": "STL",
+      "away": "MSU",
+      "homeTeam": "Stellenbosch",
+      "awayTeam": "Mamelodi Sundowns",
+      "homeScore": null,
+      "awayScore": null,
+      "played": false,
+      "round": 14,
+      "date": "2026-12-20",
+      "time": "15:30",
+      "venue": "DHL Cape Town Stadium, Cape Town",
+      "postponed": false,
+      "officialId": null,
+      "note": null
+    },
+    {
       "home": "RBA",
       "away": "SIW",
       "homeTeam": "Richards Bay",
@@ -2912,7 +2912,7 @@
       "round": null,
       "date": "2026-12-20",
       "time": "15:30",
-      "venue": "Mbombela Stadium, Nelspruit",
+      "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "postponed": false,
       "officialId": null,
       "note": null

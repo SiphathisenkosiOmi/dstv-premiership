@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:56:05.121Z",
+  "generatedAt": "2026-12-04T22:32:14.179Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -54,7 +54,7 @@
   "coverage": {
     "teams": 16,
     "matchesKnown": 240,
-    "matchesPlayed": 80,
+    "matchesPlayed": 81,
     "matchesWithKickoff": 240,
     "upcomingWithoutKickoff": 0,
     "officialLogApplied": true,
@@ -489,13 +489,13 @@
       "code": "CHP",
       "team": "Chippa United",
       "article": "Chippa United F.C.",
-      "played": 10,
+      "played": 11,
       "won": 3,
       "drawn": 5,
-      "lost": 2,
+      "lost": 3,
       "goalsFor": 7,
-      "goalsAgainst": 7,
-      "goalDifference": 0,
+      "goalsAgainst": 8,
+      "goalDifference": -1,
       "points": 14,
       "pointsAdjustment": 0,
       "note": null,
@@ -506,13 +506,6 @@
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Chippa%20United.png",
       "officialName": "Chippa United",
       "form": [
-        {
-          "outcome": "D",
-          "opponent": "Mamelodi Sundowns",
-          "score": "1-1",
-          "date": "2026-09-12",
-          "home": true
-        },
         {
           "outcome": "W",
           "opponent": "TS Galaxy",
@@ -540,15 +533,22 @@
           "score": "1-0",
           "date": "2026-11-28",
           "home": true
+        },
+        {
+          "outcome": "L",
+          "opponent": "Marumo Gallants",
+          "score": "0-1",
+          "date": "2026-12-04",
+          "home": false
         }
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Marumo Gallants",
-        "home": false,
-        "date": "2026-12-04",
+        "opponent": "AmaZulu",
+        "home": true,
+        "date": "2026-12-15",
         "time": "19:30",
-        "venue": "Royal Bafokeng Stadium, Rustenburg",
+        "venue": "Buffalo City Stadium, East London, South Africa",
         "certain": true
       }
     },
@@ -888,6 +888,73 @@
       }
     },
     {
+      "code": "MGA",
+      "team": "Marumo Gallants",
+      "article": "Marumo Gallants F.C.",
+      "played": 11,
+      "won": 2,
+      "drawn": 2,
+      "lost": 7,
+      "goalsFor": 10,
+      "goalsAgainst": 18,
+      "goalDifference": -8,
+      "points": 8,
+      "pointsAdjustment": 0,
+      "note": null,
+      "position": 13,
+      "zone": null,
+      "zoneLabel": null,
+      "zoneColour": null,
+      "badge": "https://imageorigin.supersport.com/psl/clublogos/Marumo%20Gallants.png",
+      "officialName": "Marumo Gallants",
+      "form": [
+        {
+          "outcome": "L",
+          "opponent": "Orlando Pirates",
+          "score": "0-2",
+          "date": "2026-09-20",
+          "home": true
+        },
+        {
+          "outcome": "L",
+          "opponent": "Sekhukhune United",
+          "score": "1-2",
+          "date": "2026-10-17",
+          "home": false
+        },
+        {
+          "outcome": "W",
+          "opponent": "Siwelele",
+          "score": "3-2",
+          "date": "2026-10-30",
+          "home": true
+        },
+        {
+          "outcome": "L",
+          "opponent": "Richards Bay",
+          "score": "0-1",
+          "date": "2026-11-29",
+          "home": true
+        },
+        {
+          "outcome": "W",
+          "opponent": "Chippa United",
+          "score": "1-0",
+          "date": "2026-12-04",
+          "home": true
+        }
+      ],
+      "formComplete": true,
+      "nextFixture": {
+        "opponent": "Durban City",
+        "home": false,
+        "date": "2026-12-15",
+        "time": "19:30",
+        "venue": "Chatsworth Stadium, Chatsworth",
+        "certain": true
+      }
+    },
+    {
       "code": "TSG",
       "team": "TS Galaxy",
       "article": "TS Galaxy F.C.",
@@ -901,7 +968,7 @@
       "points": 7,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 13,
+      "position": 14,
       "zone": null,
       "zoneLabel": null,
       "zoneColour": null,
@@ -968,10 +1035,10 @@
       "points": 7,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 14,
-      "zone": null,
-      "zoneLabel": null,
-      "zoneColour": null,
+      "position": 15,
+      "zone": "POT",
+      "zoneLabel": "Qualification for Playoffs",
+      "zoneColour": "#e67e22",
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Siwelele.png",
       "officialName": "Siwelele",
       "form": [
@@ -1035,10 +1102,10 @@
       "points": 6,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 15,
-      "zone": "POT",
-      "zoneLabel": "Qualification for Playoffs",
-      "zoneColour": "#e67e22",
+      "position": 16,
+      "zone": "REL",
+      "zoneLabel": "Relegation to National First Division",
+      "zoneColour": "#e74c3c",
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Richards%20Bay.png",
       "officialName": "Richards Bay",
       "form": [
@@ -1085,73 +1152,6 @@
         "date": "2026-12-06",
         "time": "15:30",
         "venue": "Mbombela Stadium, Nelspruit",
-        "certain": true
-      }
-    },
-    {
-      "code": "MGA",
-      "team": "Marumo Gallants",
-      "article": "Marumo Gallants F.C.",
-      "played": 10,
-      "won": 1,
-      "drawn": 2,
-      "lost": 7,
-      "goalsFor": 9,
-      "goalsAgainst": 18,
-      "goalDifference": -9,
-      "points": 5,
-      "pointsAdjustment": 0,
-      "note": null,
-      "position": 16,
-      "zone": "REL",
-      "zoneLabel": "Relegation to National First Division",
-      "zoneColour": "#e74c3c",
-      "badge": "https://imageorigin.supersport.com/psl/clublogos/Marumo%20Gallants.png",
-      "officialName": "Marumo Gallants",
-      "form": [
-        {
-          "outcome": "L",
-          "opponent": "AmaZulu",
-          "score": "0-1",
-          "date": "2026-09-12",
-          "home": false
-        },
-        {
-          "outcome": "L",
-          "opponent": "Orlando Pirates",
-          "score": "0-2",
-          "date": "2026-09-20",
-          "home": true
-        },
-        {
-          "outcome": "L",
-          "opponent": "Sekhukhune United",
-          "score": "1-2",
-          "date": "2026-10-17",
-          "home": false
-        },
-        {
-          "outcome": "W",
-          "opponent": "Siwelele",
-          "score": "3-2",
-          "date": "2026-10-30",
-          "home": true
-        },
-        {
-          "outcome": "L",
-          "opponent": "Richards Bay",
-          "score": "0-1",
-          "date": "2026-11-29",
-          "home": true
-        }
-      ],
-      "formComplete": true,
-      "nextFixture": {
-        "opponent": "Chippa United",
-        "home": true,
-        "date": "2026-12-04",
-        "time": "19:30",
-        "venue": "Royal Bafokeng Stadium, Rustenburg",
         "certain": true
       }
     }
@@ -2554,15 +2554,15 @@
       "away": "CHP",
       "homeTeam": "Marumo Gallants",
       "awayTeam": "Chippa United",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
+      "homeScore": 1,
+      "awayScore": 0,
+      "played": true,
       "round": 12,
       "date": "2026-12-04",
       "time": "19:30",
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674067",
       "note": null
     },
     {

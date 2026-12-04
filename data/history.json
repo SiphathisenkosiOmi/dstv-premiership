@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T14:56:05.121Z",
+  "updatedAt": "2026-12-04T22:32:14.179Z",
   "snapshots": [
     {
       "date": "2026-09-11",
@@ -11343,7 +11343,7 @@
     },
     {
       "date": "2026-12-04",
-      "capturedAt": "2026-12-04T14:56:05.121Z",
+      "capturedAt": "2026-12-04T22:32:14.179Z",
       "season": "2026-27",
       "standings": [
         {
@@ -11398,9 +11398,9 @@
           "code": "CHP",
           "team": "Chippa United",
           "position": 7,
-          "played": 10,
+          "played": 11,
           "points": 14,
-          "goalDifference": 0
+          "goalDifference": -1
         },
         {
           "code": "STL",
@@ -11443,9 +11443,17 @@
           "goalDifference": -5
         },
         {
+          "code": "MGA",
+          "team": "Marumo Gallants",
+          "position": 13,
+          "played": 11,
+          "points": 8,
+          "goalDifference": -8
+        },
+        {
           "code": "TSG",
           "team": "TS Galaxy",
-          "position": 13,
+          "position": 14,
           "played": 10,
           "points": 7,
           "goalDifference": -6
@@ -11453,7 +11461,7 @@
         {
           "code": "SIW",
           "team": "Siwelele",
-          "position": 14,
+          "position": 15,
           "played": 10,
           "points": 7,
           "goalDifference": -7
@@ -11461,18 +11469,10 @@
         {
           "code": "RBA",
           "team": "Richards Bay",
-          "position": 15,
+          "position": 16,
           "played": 10,
           "points": 6,
           "goalDifference": -11
-        },
-        {
-          "code": "MGA",
-          "team": "Marumo Gallants",
-          "position": 16,
-          "played": 10,
-          "points": 5,
-          "goalDifference": -9
         }
       ]
     }

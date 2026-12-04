@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:24:42.684Z",
+  "generatedAt": "2026-12-04T14:56:05.121Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -682,7 +682,7 @@
         "home": false,
         "date": "2026-12-08",
         "time": "19:30",
-        "venue": "Dr Molemela Stadium, Bloemfontein",
+        "venue": "Free State Stadium, Bloemfontein",
         "certain": true
       }
     },
@@ -1017,7 +1017,7 @@
         "home": true,
         "date": "2026-12-08",
         "time": "19:30",
-        "venue": "Dr Molemela Stadium, Bloemfontein",
+        "venue": "Free State Stadium, Bloemfontein",
         "certain": true
       }
     },
@@ -2672,7 +2672,7 @@
       "round": null,
       "date": "2026-12-08",
       "time": "19:30",
-      "venue": "Dr Molemela Stadium, Bloemfontein",
+      "venue": "Free State Stadium, Bloemfontein",
       "postponed": false,
       "officialId": null,
       "note": null

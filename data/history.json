@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:54:24.697Z",
+  "updatedAt": "2026-12-05T18:03:34.552Z",
   "snapshots": [
     {
       "date": "2026-09-11",
@@ -11478,16 +11478,16 @@
     },
     {
       "date": "2026-12-05",
-      "capturedAt": "2026-12-05T07:54:24.697Z",
+      "capturedAt": "2026-12-05T18:03:34.552Z",
       "season": "2026-27",
       "standings": [
         {
           "code": "MSU",
           "team": "Mamelodi Sundowns",
           "position": 1,
-          "played": 11,
-          "points": 29,
-          "goalDifference": 22
+          "played": 12,
+          "points": 32,
+          "goalDifference": 25
         },
         {
           "code": "OPR",
@@ -11501,33 +11501,33 @@
           "code": "AMA",
           "team": "AmaZulu",
           "position": 3,
-          "played": 9,
-          "points": 22,
+          "played": 10,
+          "points": 23,
           "goalDifference": 5
         },
         {
           "code": "MIL",
           "team": "Milford",
           "position": 4,
-          "played": 10,
+          "played": 11,
           "points": 18,
+          "goalDifference": 3
+        },
+        {
+          "code": "KZC",
+          "team": "Kaizer Chiefs",
+          "position": 5,
+          "played": 11,
+          "points": 17,
           "goalDifference": 4
         },
         {
           "code": "SEK",
           "team": "Sekhukhune United",
-          "position": 5,
-          "played": 10,
-          "points": 15,
-          "goalDifference": 0
-        },
-        {
-          "code": "KZC",
-          "team": "Kaizer Chiefs",
           "position": 6,
-          "played": 10,
-          "points": 14,
-          "goalDifference": 3
+          "played": 11,
+          "points": 16,
+          "goalDifference": 0
         },
         {
           "code": "CHP",
@@ -11546,9 +11546,17 @@
           "goalDifference": 0
         },
         {
+          "code": "GDA",
+          "team": "Lamontville Golden Arrows",
+          "position": 9,
+          "played": 11,
+          "points": 11,
+          "goalDifference": -1
+        },
+        {
           "code": "DCI",
           "team": "Durban City",
-          "position": 9,
+          "position": 10,
           "played": 10,
           "points": 10,
           "goalDifference": -3
@@ -11556,30 +11564,22 @@
         {
           "code": "KRU",
           "team": "Kruger United",
-          "position": 10,
-          "played": 10,
-          "points": 10,
-          "goalDifference": -10
-        },
-        {
-          "code": "GDA",
-          "team": "Lamontville Golden Arrows",
           "position": 11,
-          "played": 10,
-          "points": 8,
-          "goalDifference": -4
-        },
-        {
-          "code": "PLK",
-          "team": "Polokwane City",
-          "position": 12,
-          "played": 10,
-          "points": 8,
-          "goalDifference": -5
+          "played": 11,
+          "points": 10,
+          "goalDifference": -13
         },
         {
           "code": "MGA",
           "team": "Marumo Gallants",
+          "position": 12,
+          "played": 11,
+          "points": 8,
+          "goalDifference": -8
+        },
+        {
+          "code": "PLK",
+          "team": "Polokwane City",
           "position": 13,
           "played": 11,
           "points": 8,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:40:46.679Z",
+  "generatedAt": "2026-12-06T17:56:02.131Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -54,7 +54,7 @@
   "coverage": {
     "teams": 16,
     "matchesKnown": 240,
-    "matchesPlayed": 85,
+    "matchesPlayed": 86,
     "matchesWithKickoff": 240,
     "upcomingWithoutKickoff": 0,
     "officialLogApplied": true,
@@ -821,6 +821,73 @@
       }
     },
     {
+      "code": "TSG",
+      "team": "TS Galaxy",
+      "article": "TS Galaxy F.C.",
+      "played": 11,
+      "won": 1,
+      "drawn": 5,
+      "lost": 5,
+      "goalsFor": 8,
+      "goalsAgainst": 14,
+      "goalDifference": -6,
+      "points": 8,
+      "pointsAdjustment": 0,
+      "note": null,
+      "position": 12,
+      "zone": null,
+      "zoneLabel": null,
+      "zoneColour": null,
+      "badge": "https://imageorigin.supersport.com/psl/clublogos/TS%20Galaxy.png",
+      "officialName": "TS Galaxy",
+      "form": [
+        {
+          "outcome": "L",
+          "opponent": "Chippa United",
+          "score": "0-1",
+          "date": "2026-09-20",
+          "home": true
+        },
+        {
+          "outcome": "L",
+          "opponent": "Orlando Pirates",
+          "score": "0-3",
+          "date": "2026-10-13",
+          "home": false
+        },
+        {
+          "outcome": "D",
+          "opponent": "Polokwane City",
+          "score": "0-0",
+          "date": "2026-10-31",
+          "home": false
+        },
+        {
+          "outcome": "L",
+          "opponent": "Stellenbosch",
+          "score": "0-1",
+          "date": "2026-11-27",
+          "home": false
+        },
+        {
+          "outcome": "D",
+          "opponent": "Richards Bay",
+          "score": "1-1",
+          "date": "2026-12-06",
+          "home": true
+        }
+      ],
+      "formComplete": true,
+      "nextFixture": {
+        "opponent": "Kaizer Chiefs",
+        "home": false,
+        "date": "2026-12-15",
+        "time": "19:30",
+        "venue": "Moses Mabhida Stadium, Durban",
+        "certain": true
+      }
+    },
+    {
       "code": "MGA",
       "team": "Marumo Gallants",
       "article": "Marumo Gallants F.C.",
@@ -834,7 +901,7 @@
       "points": 8,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 12,
+      "position": 13,
       "zone": null,
       "zoneLabel": null,
       "zoneColour": null,
@@ -901,7 +968,7 @@
       "points": 8,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 13,
+      "position": 14,
       "zone": null,
       "zoneLabel": null,
       "zoneColour": null,
@@ -951,73 +1018,6 @@
         "date": "2026-12-16",
         "time": "18:00",
         "venue": "Old Peter Mokaba Stadium, Polokwane",
-        "certain": true
-      }
-    },
-    {
-      "code": "TSG",
-      "team": "TS Galaxy",
-      "article": "TS Galaxy F.C.",
-      "played": 10,
-      "won": 1,
-      "drawn": 4,
-      "lost": 5,
-      "goalsFor": 7,
-      "goalsAgainst": 13,
-      "goalDifference": -6,
-      "points": 7,
-      "pointsAdjustment": 0,
-      "note": null,
-      "position": 14,
-      "zone": null,
-      "zoneLabel": null,
-      "zoneColour": null,
-      "badge": "https://imageorigin.supersport.com/psl/clublogos/TS%20Galaxy.png",
-      "officialName": "TS Galaxy",
-      "form": [
-        {
-          "outcome": "L",
-          "opponent": "Kruger United",
-          "score": "0-1",
-          "date": "2026-09-13",
-          "home": true
-        },
-        {
-          "outcome": "L",
-          "opponent": "Chippa United",
-          "score": "0-1",
-          "date": "2026-09-20",
-          "home": true
-        },
-        {
-          "outcome": "L",
-          "opponent": "Orlando Pirates",
-          "score": "0-3",
-          "date": "2026-10-13",
-          "home": false
-        },
-        {
-          "outcome": "D",
-          "opponent": "Polokwane City",
-          "score": "0-0",
-          "date": "2026-10-31",
-          "home": false
-        },
-        {
-          "outcome": "L",
-          "opponent": "Stellenbosch",
-          "score": "0-1",
-          "date": "2026-11-27",
-          "home": false
-        }
-      ],
-      "formComplete": true,
-      "nextFixture": {
-        "opponent": "Richards Bay",
-        "home": true,
-        "date": "2026-12-06",
-        "time": "15:30",
-        "venue": "Mbombela Stadium, Nelspruit",
         "certain": true
       }
     },
@@ -1092,14 +1092,14 @@
       "code": "RBA",
       "team": "Richards Bay",
       "article": "Richards Bay F.C.",
-      "played": 10,
+      "played": 11,
       "won": 1,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 6,
-      "goalsFor": 12,
-      "goalsAgainst": 23,
+      "goalsFor": 13,
+      "goalsAgainst": 24,
       "goalDifference": -11,
-      "points": 6,
+      "points": 7,
       "pointsAdjustment": 0,
       "note": null,
       "position": 16,
@@ -1109,13 +1109,6 @@
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Richards%20Bay.png",
       "officialName": "Richards Bay",
       "form": [
-        {
-          "outcome": "L",
-          "opponent": "Milford",
-          "score": "1-5",
-          "date": "2026-09-13",
-          "home": false
-        },
         {
           "outcome": "L",
           "opponent": "Sekhukhune United",
@@ -1143,15 +1136,22 @@
           "score": "1-0",
           "date": "2026-11-29",
           "home": false
+        },
+        {
+          "outcome": "D",
+          "opponent": "TS Galaxy",
+          "score": "1-1",
+          "date": "2026-12-06",
+          "home": false
         }
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "TS Galaxy",
-        "home": false,
-        "date": "2026-12-06",
+        "opponent": "Orlando Pirates",
+        "home": true,
+        "date": "2026-12-16",
         "time": "15:30",
-        "venue": "Mbombela Stadium, Nelspruit",
+        "venue": "Richards Bay Stadium, Richards Bay",
         "certain": true
       }
     }
@@ -2634,15 +2634,15 @@
       "away": "RBA",
       "homeTeam": "TS Galaxy",
       "awayTeam": "Richards Bay",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
+      "homeScore": 1,
+      "awayScore": 1,
+      "played": true,
       "round": null,
       "date": "2026-12-06",
       "time": "15:30",
       "venue": "Mbombela Stadium, Nelspruit",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674073",
       "note": null
     },
     {
@@ -5010,6 +5010,22 @@
       },
       {
         "rank": 2,
+        "player": "Iqraam Rayners",
+        "article": "Iqraam Rayners",
+        "nationality": "RSA",
+        "club": "Mamelodi Sundowns",
+        "value": 7
+      },
+      {
+        "rank": 3,
+        "player": "Nqaba Xulu",
+        "article": "Nqaba Xulu",
+        "nationality": "RSA",
+        "club": "Richards Bay",
+        "value": 6
+      },
+      {
+        "rank": 4,
         "player": "Tshepang Moremi",
         "article": "Tshepang Moremi",
         "nationality": "RSA",
@@ -5017,15 +5033,7 @@
         "value": 5
       },
       {
-        "rank": 2,
-        "player": "Nqaba Xulu",
-        "article": "Nqaba Xulu",
-        "nationality": "RSA",
-        "club": "Richards Bay",
-        "value": 5
-      },
-      {
-        "rank": 4,
+        "rank": 5,
         "player": "Victor Letsoalo",
         "article": "Victor Letsoalo",
         "nationality": "RSA",
@@ -5033,7 +5041,23 @@
         "value": 4
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "player": "Tashreeq Matthews",
+        "article": "Tashreeq Matthews",
+        "nationality": "RSA",
+        "club": "Mamelodi Sundowns",
+        "value": 4
+      },
+      {
+        "rank": 5,
+        "player": "Khetukuthula Ndlovu",
+        "article": "Khetukuthula Ndlovu",
+        "nationality": "RSA",
+        "club": "Kruger United",
+        "value": 4
+      },
+      {
+        "rank": 5,
         "player": "Boitumelo Radiopane",
         "article": "Boitumelo Radiopane",
         "nationality": "RSA",
@@ -5041,15 +5065,7 @@
         "value": 4
       },
       {
-        "rank": 4,
-        "player": "Iqraam Rayners",
-        "article": "Iqraam Rayners",
-        "nationality": "RSA",
-        "club": "Mamelodi Sundowns",
-        "value": 4
-      },
-      {
-        "rank": 4,
+        "rank": 5,
         "player": "Mvelo Zikakayo",
         "article": "Mvelo Zikakayo",
         "nationality": "RSA",
@@ -5057,27 +5073,11 @@
         "value": 4
       },
       {
-        "rank": 7,
+        "rank": 10,
         "player": "Wandile Duba",
         "article": "Wandile Duba",
         "nationality": "RSA",
         "club": "Kaizer Chiefs",
-        "value": 3
-      },
-      {
-        "rank": 7,
-        "player": "Brayan Leon",
-        "article": "Brayan Leon",
-        "nationality": "COL",
-        "club": "Mamelodi Sundowns",
-        "value": 3
-      },
-      {
-        "rank": 7,
-        "player": "Tashreeq Matthews",
-        "article": "Tashreeq Matthews",
-        "nationality": "RSA",
-        "club": "Mamelodi Sundowns",
         "value": 3
       }
     ],
@@ -5100,6 +5100,14 @@
       },
       {
         "rank": 1,
+        "player": "Moses Mthembu",
+        "article": "Moses Mthembu",
+        "nationality": "RSA",
+        "club": "Richards Bay",
+        "value": 4
+      },
+      {
+        "rank": 1,
         "player": "Nkosikhona Radebe",
         "article": "Nkosikhona Radebe",
         "nationality": "RSA",
@@ -5107,7 +5115,15 @@
         "value": 4
       },
       {
-        "rank": 4,
+        "rank": 5,
+        "player": "Marcelo Allende",
+        "article": "Marcelo Allende",
+        "nationality": "CHI",
+        "club": "Mamelodi Sundowns",
+        "value": 3
+      },
+      {
+        "rank": 5,
         "player": "Oswin Appollis",
         "article": "Oswin Appollis",
         "nationality": "RSA",
@@ -5115,15 +5131,7 @@
         "value": 3
       },
       {
-        "rank": 4,
-        "player": "Moses Mthembu",
-        "article": "Moses Mthembu",
-        "nationality": "RSA",
-        "club": "Richards Bay",
-        "value": 3
-      },
-      {
-        "rank": 4,
+        "rank": 5,
         "player": "Tebogo Potsane",
         "article": "Tebogo Potsane",
         "nationality": "RSA",
@@ -5131,7 +5139,15 @@
         "value": 3
       },
       {
-        "rank": 7,
+        "rank": 5,
+        "player": "Ronaldo Van Neel",
+        "article": "Ronaldo Van Neel",
+        "nationality": "RSA",
+        "club": "Golden Arrows",
+        "value": 3
+      },
+      {
+        "rank": 9,
         "player": "Menzi Chili",
         "article": "Menzi Chili",
         "nationality": "RSA",
@@ -5139,27 +5155,11 @@
         "value": 2
       },
       {
-        "rank": 7,
+        "rank": 9,
         "player": "Raoul Daniels",
         "article": "Raoul Daniels",
         "nationality": "RSA",
         "club": "Stellenbosch",
-        "value": 2
-      },
-      {
-        "rank": 7,
-        "player": "Justice Figuareido",
-        "article": "Justice Figuareido",
-        "nationality": "ESW",
-        "club": "Chippa United",
-        "value": 2
-      },
-      {
-        "rank": 7,
-        "player": "Tshepo Kakora",
-        "article": "Tshepo Kakora",
-        "nationality": "RSA",
-        "club": "TS Galaxy",
         "value": 2
       }
     ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:40:46.679Z",
+  "updatedAt": "2026-12-06T17:56:02.131Z",
   "snapshots": [
     {
       "date": "2026-09-11",
@@ -11613,7 +11613,7 @@
     },
     {
       "date": "2026-12-06",
-      "capturedAt": "2026-12-06T07:40:46.679Z",
+      "capturedAt": "2026-12-06T17:56:02.131Z",
       "season": "2026-27",
       "standings": [
         {
@@ -11705,9 +11705,17 @@
           "goalDifference": -13
         },
         {
+          "code": "TSG",
+          "team": "TS Galaxy",
+          "position": 12,
+          "played": 11,
+          "points": 8,
+          "goalDifference": -6
+        },
+        {
           "code": "MGA",
           "team": "Marumo Gallants",
-          "position": 12,
+          "position": 13,
           "played": 11,
           "points": 8,
           "goalDifference": -8
@@ -11715,18 +11723,10 @@
         {
           "code": "PLK",
           "team": "Polokwane City",
-          "position": 13,
+          "position": 14,
           "played": 11,
           "points": 8,
           "goalDifference": -8
-        },
-        {
-          "code": "TSG",
-          "team": "TS Galaxy",
-          "position": 14,
-          "played": 10,
-          "points": 7,
-          "goalDifference": -6
         },
         {
           "code": "SIW",
@@ -11740,8 +11740,8 @@
           "code": "RBA",
           "team": "Richards Bay",
           "position": 16,
-          "played": 10,
-          "points": 6,
+          "played": 11,
+          "points": 7,
           "goalDifference": -11
         }
       ]

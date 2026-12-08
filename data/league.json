@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:58:22.911Z",
+  "generatedAt": "2026-12-08T23:35:35.529Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -17,9 +17,9 @@
   "sources": [
     {
       "name": "Premier Soccer League",
-      "detail": "Unavailable on this run",
-      "url": "https://www.psl.co.za/matchcentre",
-      "available": false,
+      "detail": "Official match centre",
+      "url": "https://www.psl.co.za/matchcentre?type=fixtures",
+      "available": true,
       "provides": [
         "log",
         "fixtures",
@@ -32,7 +32,7 @@
       "name": "Wikipedia",
       "detail": "2026–27 South African Premiership",
       "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_South_African_Premiership",
-      "lastUpdated": "2026-12-06",
+      "lastUpdated": "2026-12-08",
       "available": true,
       "provides": [
         "full results grid",
@@ -54,11 +54,11 @@
   "coverage": {
     "teams": 16,
     "matchesKnown": 240,
-    "matchesPlayed": 86,
+    "matchesPlayed": 87,
     "matchesWithKickoff": 240,
     "upcomingWithoutKickoff": 0,
-    "officialLogApplied": false,
-    "scheduleIsPartial": true
+    "officialLogApplied": true,
+    "scheduleIsPartial": false
   },
   "zones": [
     {
@@ -102,6 +102,7 @@
       "zoneLabel": "Qualification for CAF Champions League",
       "zoneColour": "#2ecc71",
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Mamelodi%20Sundowns.png",
+      "officialName": "Mamelodi Sundowns",
       "form": [
         {
           "outcome": "D",
@@ -168,6 +169,7 @@
       "zoneLabel": "Qualification for CAF Champions League",
       "zoneColour": "#2ecc71",
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Orlando%20Pirates.png",
+      "officialName": "Orlando Pirates",
       "form": [
         {
           "outcome": "W",
@@ -234,6 +236,7 @@
       "zoneLabel": "Qualification for CAF Confederation Cup",
       "zoneColour": "#3498db",
       "badge": "https://imageorigin.supersport.com/psl/clublogos/AmaZulu%20FC.png",
+      "officialName": "AmaZulu FC",
       "form": [
         {
           "outcome": "W",
@@ -300,6 +303,7 @@
       "zoneLabel": null,
       "zoneColour": null,
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Milford%20FC.png",
+      "officialName": "Milford FC",
       "form": [
         {
           "outcome": "W",
@@ -366,6 +370,7 @@
       "zoneLabel": null,
       "zoneColour": null,
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Kaizer%20Chiefs.png",
+      "officialName": "Kaizer Chiefs",
       "form": [
         {
           "outcome": "D",
@@ -432,6 +437,7 @@
       "zoneLabel": null,
       "zoneColour": null,
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Sekhukhune%20United.png",
+      "officialName": "Sekhukhune United",
       "form": [
         {
           "outcome": "W",
@@ -498,6 +504,7 @@
       "zoneLabel": null,
       "zoneColour": null,
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Chippa%20United.png",
+      "officialName": "Chippa United",
       "form": [
         {
           "outcome": "W",
@@ -564,6 +571,7 @@
       "zoneLabel": null,
       "zoneColour": null,
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Stellenbosch%20FC.png",
+      "officialName": "Stellenbosch FC",
       "form": [
         {
           "outcome": "D",
@@ -630,6 +638,7 @@
       "zoneLabel": null,
       "zoneColour": null,
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Golden%20Arrows.png",
+      "officialName": "Golden Arrows",
       "form": [
         {
           "outcome": "D",
@@ -678,16 +687,16 @@
       }
     },
     {
-      "code": "DCI",
-      "team": "Durban City",
-      "article": "Durban City F.C. (2024)",
-      "played": 10,
+      "code": "SIW",
+      "team": "Siwelele",
+      "article": "Siwelele F.C.",
+      "played": 11,
       "won": 2,
       "drawn": 4,
-      "lost": 4,
-      "goalsFor": 9,
-      "goalsAgainst": 12,
-      "goalDifference": -3,
+      "lost": 5,
+      "goalsFor": 11,
+      "goalsAgainst": 16,
+      "goalDifference": -5,
       "points": 10,
       "pointsAdjustment": 0,
       "note": null,
@@ -695,15 +704,76 @@
       "zone": null,
       "zoneLabel": null,
       "zoneColour": null,
-      "badge": "https://imageorigin.supersport.com/psl/clublogos/Durban%20City.png",
+      "badge": "https://imageorigin.supersport.com/psl/clublogos/Siwelele.png",
+      "officialName": "Siwelele",
       "form": [
         {
+          "outcome": "D",
+          "opponent": "Lamontville Golden Arrows",
+          "score": "1-1",
+          "date": "2026-09-13",
+          "home": true
+        },
+        {
+          "outcome": "W",
+          "opponent": "Polokwane City",
+          "score": "1-0",
+          "date": "2026-10-18",
+          "home": true
+        },
+        {
           "outcome": "L",
-          "opponent": "Orlando Pirates",
-          "score": "0-2",
-          "date": "2026-09-17",
+          "opponent": "Marumo Gallants",
+          "score": "2-3",
+          "date": "2026-10-30",
           "home": false
         },
+        {
+          "outcome": "D",
+          "opponent": "Sekhukhune United",
+          "score": "0-0",
+          "date": "2026-11-29",
+          "home": false
+        },
+        {
+          "outcome": "W",
+          "opponent": "Durban City",
+          "score": "2-0",
+          "date": "2026-12-08",
+          "home": true
+        }
+      ],
+      "formComplete": true,
+      "nextFixture": {
+        "opponent": "Kruger United",
+        "home": false,
+        "date": "2026-12-15",
+        "time": "19:30",
+        "venue": "Mbombela Stadium, Nelspruit",
+        "certain": true
+      }
+    },
+    {
+      "code": "DCI",
+      "team": "Durban City",
+      "article": "Durban City F.C. (2024)",
+      "played": 11,
+      "won": 2,
+      "drawn": 4,
+      "lost": 5,
+      "goalsFor": 9,
+      "goalsAgainst": 14,
+      "goalDifference": -5,
+      "points": 10,
+      "pointsAdjustment": 0,
+      "note": null,
+      "position": 11,
+      "zone": null,
+      "zoneLabel": null,
+      "zoneColour": null,
+      "badge": "https://imageorigin.supersport.com/psl/clublogos/Durban%20City.png",
+      "officialName": "Durban City",
+      "form": [
         {
           "outcome": "D",
           "opponent": "Milford",
@@ -731,15 +801,22 @@
           "score": "3-1",
           "date": "2026-11-24",
           "home": true
+        },
+        {
+          "outcome": "L",
+          "opponent": "Siwelele",
+          "score": "0-2",
+          "date": "2026-12-08",
+          "home": false
         }
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Siwelele",
-        "home": false,
-        "date": "2026-12-08",
+        "opponent": "Marumo Gallants",
+        "home": true,
+        "date": "2026-12-15",
         "time": "19:30",
-        "venue": "Free State Stadium, Bloemfontein",
+        "venue": "Chatsworth Stadium, Chatsworth",
         "certain": true
       }
     },
@@ -757,11 +834,12 @@
       "points": 10,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 11,
+      "position": 12,
       "zone": null,
       "zoneLabel": null,
       "zoneColour": null,
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Kruger%20United.png",
+      "officialName": "Kruger United",
       "form": [
         {
           "outcome": "L",
@@ -823,11 +901,12 @@
       "points": 8,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 12,
+      "position": 13,
       "zone": null,
       "zoneLabel": null,
       "zoneColour": null,
       "badge": "https://imageorigin.supersport.com/psl/clublogos/TS%20Galaxy.png",
+      "officialName": "TS Galaxy",
       "form": [
         {
           "outcome": "L",
@@ -889,11 +968,12 @@
       "points": 8,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 13,
+      "position": 14,
       "zone": null,
       "zoneLabel": null,
       "zoneColour": null,
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Marumo%20Gallants.png",
+      "officialName": "Marumo Gallants",
       "form": [
         {
           "outcome": "L",
@@ -955,11 +1035,12 @@
       "points": 8,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 14,
-      "zone": null,
-      "zoneLabel": null,
-      "zoneColour": null,
+      "position": 15,
+      "zone": "POT",
+      "zoneLabel": "Qualification for Playoffs",
+      "zoneColour": "#e67e22",
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Polokwane%20City.png",
+      "officialName": "Polokwane City",
       "form": [
         {
           "outcome": "L",
@@ -1008,72 +1089,6 @@
       }
     },
     {
-      "code": "SIW",
-      "team": "Siwelele",
-      "article": "Siwelele F.C.",
-      "played": 10,
-      "won": 1,
-      "drawn": 4,
-      "lost": 5,
-      "goalsFor": 9,
-      "goalsAgainst": 16,
-      "goalDifference": -7,
-      "points": 7,
-      "pointsAdjustment": 0,
-      "note": null,
-      "position": 15,
-      "zone": "POT",
-      "zoneLabel": "Qualification for Playoffs",
-      "zoneColour": "#e67e22",
-      "badge": "https://imageorigin.supersport.com/psl/clublogos/Siwelele.png",
-      "form": [
-        {
-          "outcome": "L",
-          "opponent": "Mamelodi Sundowns",
-          "score": "0-3",
-          "date": "2026-09-09",
-          "home": false
-        },
-        {
-          "outcome": "D",
-          "opponent": "Lamontville Golden Arrows",
-          "score": "1-1",
-          "date": "2026-09-13",
-          "home": true
-        },
-        {
-          "outcome": "W",
-          "opponent": "Polokwane City",
-          "score": "1-0",
-          "date": "2026-10-18",
-          "home": true
-        },
-        {
-          "outcome": "L",
-          "opponent": "Marumo Gallants",
-          "score": "2-3",
-          "date": "2026-10-30",
-          "home": false
-        },
-        {
-          "outcome": "D",
-          "opponent": "Sekhukhune United",
-          "score": "0-0",
-          "date": "2026-11-29",
-          "home": false
-        }
-      ],
-      "formComplete": true,
-      "nextFixture": {
-        "opponent": "Durban City",
-        "home": true,
-        "date": "2026-12-08",
-        "time": "19:30",
-        "venue": "Free State Stadium, Bloemfontein",
-        "certain": true
-      }
-    },
-    {
       "code": "RBA",
       "team": "Richards Bay",
       "article": "Richards Bay F.C.",
@@ -1092,6 +1107,7 @@
       "zoneLabel": "Relegation to National First Division",
       "zoneColour": "#e74c3c",
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Richards%20Bay.png",
+      "officialName": "Richards Bay",
       "form": [
         {
           "outcome": "L",
@@ -1135,7 +1151,7 @@
         "home": true,
         "date": "2026-12-16",
         "time": "15:30",
-        "venue": "Richards Bay Stadium, Richards Bay",
+        "venue": "King Goodwill Zwelithini Stadium, Durban",
         "certain": true
       }
     }
@@ -1154,7 +1170,7 @@
       "time": "15:00",
       "venue": "King Goodwill Zwelithini Stadium, Durban",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673979",
       "note": null
     },
     {
@@ -1170,7 +1186,7 @@
       "time": "15:00",
       "venue": "Orlando Amstel Arena, Soweto",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673978",
       "note": null
     },
     {
@@ -1186,7 +1202,7 @@
       "time": "15:00",
       "venue": "Sugar Ray Xulu Stadium, Clermont",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673980",
       "note": null
     },
     {
@@ -1202,7 +1218,7 @@
       "time": "17:30",
       "venue": "Seshego Stadium, Polokwane",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673982",
       "note": null
     },
     {
@@ -1218,7 +1234,7 @@
       "time": "20:00",
       "venue": "Mbombela Stadium, Nelspruit",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673983",
       "note": null
     },
     {
@@ -1234,7 +1250,7 @@
       "time": null,
       "venue": "Richards Bay Stadium, Richards Bay",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673984",
       "note": null
     },
     {
@@ -1250,7 +1266,7 @@
       "time": null,
       "venue": "Free State Stadium, Bloemfontein",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673985",
       "note": null
     },
     {
@@ -1266,7 +1282,7 @@
       "time": "19:30",
       "venue": "Dobsonville Stadium, Soweto, Johannesburg",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673987",
       "note": null
     },
     {
@@ -1282,7 +1298,7 @@
       "time": "19:30",
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673989",
       "note": null
     },
     {
@@ -1298,7 +1314,7 @@
       "time": "19:30",
       "venue": "Seshego Stadium, Polokwane",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673990",
       "note": null
     },
     {
@@ -1314,7 +1330,7 @@
       "time": "19:30",
       "venue": "Mbombela Stadium, Nelspruit",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673993",
       "note": null
     },
     {
@@ -1330,7 +1346,7 @@
       "time": "19:30",
       "venue": "Jonsson Kings Park Stadium, Durban, KN",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673986",
       "note": null
     },
     {
@@ -1346,7 +1362,7 @@
       "time": null,
       "venue": "Chatsworth Stadium, Chatsworth",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673988",
       "note": null
     },
     {
@@ -1362,7 +1378,7 @@
       "time": null,
       "venue": "FNB Stadium, Johannesburg",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673991",
       "note": null
     },
     {
@@ -1378,7 +1394,7 @@
       "time": null,
       "venue": "Richards Bay Stadium, Richards Bay",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673992",
       "note": null
     },
     {
@@ -1394,7 +1410,7 @@
       "time": "19:30",
       "venue": "Athlone Stadium, Cape Town",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673995",
       "note": null
     },
     {
@@ -1410,7 +1426,7 @@
       "time": "15:00",
       "venue": "Jonsson Kings Park Stadium, Durban, KN",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673996",
       "note": null
     },
     {
@@ -1426,7 +1442,7 @@
       "time": "15:00",
       "venue": "FNB Stadium, Johannesburg",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673997",
       "note": null
     },
     {
@@ -1442,7 +1458,7 @@
       "time": "17:30",
       "venue": "Seshego Stadium, Polokwane",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673998",
       "note": null
     },
     {
@@ -1458,7 +1474,7 @@
       "time": "20:00",
       "venue": "Sugar Ray Xulu Stadium, Clermont",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673999",
       "note": null
     },
     {
@@ -1474,7 +1490,7 @@
       "time": null,
       "venue": "Chatsworth Stadium, Chatsworth",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673994",
       "note": null
     },
     {
@@ -1490,7 +1506,7 @@
       "time": null,
       "venue": "Jonsson Kings Park Stadium, Durban, KN",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674001",
       "note": null
     },
     {
@@ -1506,7 +1522,7 @@
       "time": null,
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674000",
       "note": null
     },
     {
@@ -1522,7 +1538,7 @@
       "time": null,
       "venue": "Loftus Versfeld Stadium, Pretoria",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2673981",
       "note": null
     },
     {
@@ -1538,7 +1554,7 @@
       "time": "19:30",
       "venue": "Mbombela Stadium, Nelspruit",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674002",
       "note": null
     },
     {
@@ -1554,7 +1570,7 @@
       "time": "19:30",
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674004",
       "note": null
     },
     {
@@ -1570,7 +1586,7 @@
       "time": "19:30",
       "venue": "Orlando Amstel Arena, Soweto",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674005",
       "note": null
     },
     {
@@ -1586,7 +1602,7 @@
       "time": "19:30",
       "venue": "Free State Stadium, Bloemfontein",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674006",
       "note": null
     },
     {
@@ -1602,7 +1618,7 @@
       "time": "19:30",
       "venue": "King Goodwill Zwelithini Stadium, Durban",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674007",
       "note": null
     },
     {
@@ -1618,7 +1634,7 @@
       "time": null,
       "venue": "Loftus Versfeld Stadium, Pretoria",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674003",
       "note": null
     },
     {
@@ -1634,7 +1650,7 @@
       "time": null,
       "venue": "Old Peter Mokaba Stadium, Polokwane",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674008",
       "note": null
     },
     {
@@ -1650,7 +1666,7 @@
       "time": null,
       "venue": "Princess Magogo Stadium, Durban",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674009",
       "note": null
     },
     {
@@ -1666,7 +1682,7 @@
       "time": "19:30",
       "venue": "Chatsworth Stadium, Chatsworth",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674017",
       "note": null
     },
     {
@@ -1682,7 +1698,7 @@
       "time": "19:30",
       "venue": "Mbombela Stadium, Nelspruit",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674013",
       "note": null
     },
     {
@@ -1698,7 +1714,7 @@
       "time": "19:30",
       "venue": "Loftus Versfeld Stadium, Pretoria",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674056",
       "note": null
     },
     {
@@ -1714,7 +1730,7 @@
       "time": "19:30",
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674010",
       "note": null
     },
     {
@@ -1730,7 +1746,7 @@
       "time": "19:30",
       "venue": "Princess Magogo Stadium, Durban",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674011",
       "note": null
     },
     {
@@ -1746,7 +1762,7 @@
       "time": "15:00",
       "venue": "Buffalo City Stadium, East London, South Africa",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674012",
       "note": null
     },
     {
@@ -1762,7 +1778,7 @@
       "time": null,
       "venue": "Old Peter Mokaba Stadium, Polokwane",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674014",
       "note": null
     },
     {
@@ -1778,7 +1794,7 @@
       "time": null,
       "venue": "Dobsonville Stadium, Soweto, Johannesburg",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674015",
       "note": null
     },
     {
@@ -1794,7 +1810,7 @@
       "time": null,
       "venue": "King Goodwill Zwelithini Stadium, Durban",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674016",
       "note": null
     },
     {
@@ -1810,7 +1826,7 @@
       "time": "19:30",
       "venue": "Loftus Versfeld Stadium, Pretoria",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674030",
       "note": null
     },
     {
@@ -1826,7 +1842,7 @@
       "time": "19:30",
       "venue": "Athlone Stadium, Cape Town",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674018",
       "note": null
     },
     {
@@ -1842,7 +1858,7 @@
       "time": "15:00",
       "venue": "Princess Magogo Stadium, Durban",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674019",
       "note": null
     },
     {
@@ -1858,7 +1874,7 @@
       "time": "15:00",
       "venue": "Old Peter Mokaba Stadium, Polokwane",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674020",
       "note": null
     },
     {
@@ -1874,7 +1890,7 @@
       "time": "17:30",
       "venue": "Buffalo City Stadium, East London, South Africa",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674021",
       "note": null
     },
     {
@@ -1890,7 +1906,7 @@
       "time": "15:00",
       "venue": "Sugar Ray Xulu Stadium, Clermont",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674022",
       "note": null
     },
     {
@@ -1906,7 +1922,7 @@
       "time": "15:00",
       "venue": "Free State Stadium, Bloemfontein",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674023",
       "note": null
     },
     {
@@ -1922,7 +1938,7 @@
       "time": "17:30",
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674024",
       "note": null
     },
     {
@@ -1938,7 +1954,7 @@
       "time": "19:30",
       "venue": "Orlando Amstel Arena, Soweto",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674025",
       "note": null
     },
     {
@@ -1954,7 +1970,7 @@
       "time": "15:00",
       "venue": "Princess Magogo Stadium, Durban",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674026",
       "note": null
     },
     {
@@ -1970,7 +1986,7 @@
       "time": "17:30",
       "venue": "Old Peter Mokaba Stadium, Polokwane",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674029",
       "note": null
     },
     {
@@ -1986,7 +2002,7 @@
       "time": "20:00",
       "venue": "Mbombela Stadium, Nelspruit",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674028",
       "note": null
     },
     {
@@ -2002,7 +2018,7 @@
       "time": "15:00",
       "venue": "Mbombela Stadium, Nelspruit",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674027",
       "note": null
     },
     {
@@ -2018,7 +2034,7 @@
       "time": "15:00",
       "venue": "Sugar Ray Xulu Stadium, Clermont",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674031",
       "note": null
     },
     {
@@ -2034,7 +2050,7 @@
       "time": "15:00",
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674033",
       "note": null
     },
     {
@@ -2050,7 +2066,7 @@
       "time": "17:30",
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674032",
       "note": null
     },
     {
@@ -2066,7 +2082,7 @@
       "time": "19:30",
       "venue": "Chatsworth Stadium, Chatsworth",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674034",
       "note": null
     },
     {
@@ -2082,7 +2098,7 @@
       "time": "19:30",
       "venue": "FNB Stadium, Johannesburg",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674037",
       "note": null
     },
     {
@@ -2098,7 +2114,7 @@
       "time": "19:30",
       "venue": "Orlando Amstel Arena, Soweto",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674041",
       "note": null
     },
     {
@@ -2114,7 +2130,7 @@
       "time": "19:30",
       "venue": "Princess Magogo Stadium, Durban",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674039",
       "note": null
     },
     {
@@ -2130,7 +2146,7 @@
       "time": "15:30",
       "venue": "Buffalo City Stadium, East London, South Africa",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674035",
       "note": null
     },
     {
@@ -2146,7 +2162,7 @@
       "time": "15:30",
       "venue": "King Goodwill Zwelithini Stadium, Durban",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674036",
       "note": null
     },
     {
@@ -2162,7 +2178,7 @@
       "time": "18:00",
       "venue": "Peter Mokaba Stadium, Polokwane",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674038",
       "note": null
     },
     {
@@ -2178,7 +2194,7 @@
       "time": "15:30",
       "venue": "Free State Stadium, Bloemfontein",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674040",
       "note": null
     },
     {
@@ -2194,7 +2210,7 @@
       "time": "19:30",
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674042",
       "note": null
     },
     {
@@ -2210,7 +2226,7 @@
       "time": "15:30",
       "venue": "FNB Stadium, Johannesburg",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674044",
       "note": null
     },
     {
@@ -2226,7 +2242,7 @@
       "time": "15:30",
       "venue": "Sugar Ray Xulu Stadium, Clermont",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674045",
       "note": null
     },
     {
@@ -2242,7 +2258,7 @@
       "time": "18:00",
       "venue": "Princess Magogo Stadium, Durban",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674048",
       "note": null
     },
     {
@@ -2258,7 +2274,7 @@
       "time": "18:00",
       "venue": "Old Peter Mokaba Stadium, Polokwane",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674046",
       "note": null
     },
     {
@@ -2274,7 +2290,7 @@
       "time": "18:00",
       "venue": "Danie Craven Stadium, Stellenbosch",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674043",
       "note": null
     },
     {
@@ -2290,7 +2306,7 @@
       "time": "20:15",
       "venue": "Mbombela Stadium, Nelspruit",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674047",
       "note": null
     },
     {
@@ -2306,7 +2322,7 @@
       "time": "20:15",
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674049",
       "note": null
     },
     {
@@ -2434,7 +2450,7 @@
       "time": "19:30",
       "venue": "Chatsworth Stadium, Chatsworth",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674058",
       "note": null
     },
     {
@@ -2450,7 +2466,7 @@
       "time": "19:30",
       "venue": "Orlando Amstel Arena, Soweto",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674062",
       "note": null
     },
     {
@@ -2466,7 +2482,7 @@
       "time": "19:30",
       "venue": "Danie Craven Stadium, Stellenbosch",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674059",
       "note": null
     },
     {
@@ -2482,7 +2498,7 @@
       "time": "15:30",
       "venue": "Nelson Mandela Bay Stadium, Gqeberha",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674061",
       "note": null
     },
     {
@@ -2498,7 +2514,7 @@
       "time": "18:00",
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674063",
       "note": null
     },
     {
@@ -2514,7 +2530,7 @@
       "time": "15:30",
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674065",
       "note": null
     },
     {
@@ -2530,7 +2546,7 @@
       "time": "18:00",
       "venue": "Peter Mokaba Stadium, Polokwane",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674064",
       "note": null
     },
     {
@@ -2546,7 +2562,7 @@
       "time": "19:30",
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674067",
       "note": null
     },
     {
@@ -2562,7 +2578,7 @@
       "time": "15:30",
       "venue": "King Goodwill Zwelithini Stadium, Durban",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674066",
       "note": null
     },
     {
@@ -2578,7 +2594,7 @@
       "time": "15:30",
       "venue": "Chatsworth Stadium, Chatsworth",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674071",
       "note": null
     },
     {
@@ -2594,7 +2610,7 @@
       "time": "18:00",
       "venue": "Loftus Versfeld Stadium, Pretoria",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674069",
       "note": null
     },
     {
@@ -2610,7 +2626,7 @@
       "time": "18:00",
       "venue": "Peter Mokaba Stadium, Polokwane",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674070",
       "note": null
     },
     {
@@ -2626,7 +2642,7 @@
       "time": "15:30",
       "venue": "Mbombela Stadium, Nelspruit",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674073",
       "note": null
     },
     {
@@ -2650,15 +2666,15 @@
       "away": "DCI",
       "homeTeam": "Siwelele",
       "awayTeam": "Durban City",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
+      "homeScore": 2,
+      "awayScore": 0,
+      "played": true,
       "round": null,
       "date": "2026-12-08",
       "time": "19:30",
       "venue": "Free State Stadium, Bloemfontein",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674072",
       "note": null
     },
     {
@@ -2784,7 +2800,7 @@
       "round": null,
       "date": "2026-12-16",
       "time": "15:30",
-      "venue": "Richards Bay Stadium, Richards Bay",
+      "venue": "King Goodwill Zwelithini Stadium, Durban",
       "postponed": false,
       "officialId": null,
       "note": null
@@ -5017,15 +5033,15 @@
         "value": 5
       },
       {
-        "rank": 5,
+        "rank": 4,
         "player": "Victor Letsoalo",
         "article": "Victor Letsoalo",
         "nationality": "RSA",
         "club": "TS Galaxy",
-        "value": 4
+        "value": 5
       },
       {
-        "rank": 5,
+        "rank": 6,
         "player": "Tashreeq Matthews",
         "article": "Tashreeq Matthews",
         "nationality": "RSA",
@@ -5033,7 +5049,7 @@
         "value": 4
       },
       {
-        "rank": 5,
+        "rank": 6,
         "player": "Khetukuthula Ndlovu",
         "article": "Khetukuthula Ndlovu",
         "nationality": "RSA",
@@ -5041,7 +5057,7 @@
         "value": 4
       },
       {
-        "rank": 5,
+        "rank": 6,
         "player": "Boitumelo Radiopane",
         "article": "Boitumelo Radiopane",
         "nationality": "RSA",
@@ -5049,7 +5065,7 @@
         "value": 4
       },
       {
-        "rank": 5,
+        "rank": 6,
         "player": "Mvelo Zikakayo",
         "article": "Mvelo Zikakayo",
         "nationality": "RSA",

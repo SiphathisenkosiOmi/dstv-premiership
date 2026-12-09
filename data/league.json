@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:35:35.529Z",
+  "generatedAt": "2026-12-09T11:32:15.628Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -209,11 +209,11 @@
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Stellenbosch",
-        "home": true,
-        "date": "2026-12-08",
-        "time": "19:30",
-        "venue": "Orlando Amstel Arena, Soweto",
+        "opponent": "Richards Bay",
+        "home": false,
+        "date": "2026-12-16",
+        "time": "15:30",
+        "venue": "King Goodwill Zwelithini Stadium, Durban",
         "certain": true
       }
     },
@@ -611,11 +611,11 @@
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Orlando Pirates",
-        "home": false,
-        "date": "2026-12-08",
+        "opponent": "Milford",
+        "home": true,
+        "date": "2026-12-15",
         "time": "19:30",
-        "venue": "Orlando Amstel Arena, Soweto",
+        "venue": "Danie Craven Stadium, Stellenbosch",
         "certain": true
       }
     },

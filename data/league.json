@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:32:15.628Z",
+  "generatedAt": "2026-12-10T03:11:12.133Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -54,7 +54,7 @@
   "coverage": {
     "teams": 16,
     "matchesKnown": 240,
-    "matchesPlayed": 87,
+    "matchesPlayed": 88,
     "matchesWithKickoff": 240,
     "upcomingWithoutKickoff": 0,
     "officialLogApplied": true,
@@ -221,14 +221,14 @@
       "code": "AMA",
       "team": "AmaZulu",
       "article": "AmaZulu F.C.",
-      "played": 10,
-      "won": 7,
+      "played": 11,
+      "won": 8,
       "drawn": 2,
       "lost": 1,
-      "goalsFor": 14,
+      "goalsFor": 15,
       "goalsAgainst": 9,
-      "goalDifference": 5,
-      "points": 23,
+      "goalDifference": 6,
+      "points": 26,
       "pointsAdjustment": 0,
       "note": null,
       "position": 3,
@@ -238,13 +238,6 @@
       "badge": "https://imageorigin.supersport.com/psl/clublogos/AmaZulu%20FC.png",
       "officialName": "AmaZulu FC",
       "form": [
-        {
-          "outcome": "W",
-          "opponent": "Marumo Gallants",
-          "score": "1-0",
-          "date": "2026-09-12",
-          "home": true
-        },
         {
           "outcome": "W",
           "opponent": "Polokwane City",
@@ -272,15 +265,22 @@
           "score": "1-1",
           "date": "2026-12-05",
           "home": false
+        },
+        {
+          "outcome": "W",
+          "opponent": "Milford",
+          "score": "1-0",
+          "date": "2026-12-09",
+          "home": true
         }
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Milford",
-        "home": true,
-        "date": "2026-12-09",
+        "opponent": "Chippa United",
+        "home": false,
+        "date": "2026-12-15",
         "time": "19:30",
-        "venue": "Chatsworth Stadium, Chatsworth",
+        "venue": "Buffalo City Stadium, East London, South Africa",
         "certain": true
       }
     },
@@ -288,13 +288,13 @@
       "code": "MIL",
       "team": "Milford",
       "article": "Milford F.C. (South Africa)",
-      "played": 11,
+      "played": 12,
       "won": 5,
       "drawn": 3,
-      "lost": 3,
+      "lost": 4,
       "goalsFor": 12,
-      "goalsAgainst": 9,
-      "goalDifference": 3,
+      "goalsAgainst": 10,
+      "goalDifference": 2,
       "points": 18,
       "pointsAdjustment": 0,
       "note": null,
@@ -305,13 +305,6 @@
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Milford%20FC.png",
       "officialName": "Milford FC",
       "form": [
-        {
-          "outcome": "W",
-          "opponent": "Richards Bay",
-          "score": "5-1",
-          "date": "2026-09-13",
-          "home": true
-        },
         {
           "outcome": "D",
           "opponent": "Durban City",
@@ -339,15 +332,22 @@
           "score": "1-2",
           "date": "2026-12-05",
           "home": true
+        },
+        {
+          "outcome": "L",
+          "opponent": "AmaZulu",
+          "score": "0-1",
+          "date": "2026-12-09",
+          "home": false
         }
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "AmaZulu",
+        "opponent": "Stellenbosch",
         "home": false,
-        "date": "2026-12-09",
+        "date": "2026-12-15",
         "time": "19:30",
-        "venue": "Chatsworth Stadium, Chatsworth",
+        "venue": "Danie Craven Stadium, Stellenbosch",
         "certain": true
       }
     },
@@ -2682,15 +2682,15 @@
       "away": "MIL",
       "homeTeam": "AmaZulu",
       "awayTeam": "Milford",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
+      "homeScore": 1,
+      "awayScore": 0,
+      "played": true,
       "round": 11,
       "date": "2026-12-09",
       "time": "19:30",
       "venue": "Chatsworth Stadium, Chatsworth",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674060",
       "note": null
     },
     {

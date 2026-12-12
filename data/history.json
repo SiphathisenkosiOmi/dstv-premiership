@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:55:24.225Z",
+  "updatedAt": "2026-12-12T05:54:21.683Z",
   "snapshots": [
     {
       "date": "2026-09-11",
@@ -12289,6 +12289,141 @@
     {
       "date": "2026-12-11",
       "capturedAt": "2026-12-11T10:55:24.225Z",
+      "season": "2026-27",
+      "standings": [
+        {
+          "code": "MSU",
+          "team": "Mamelodi Sundowns",
+          "position": 1,
+          "played": 12,
+          "points": 32,
+          "goalDifference": 25
+        },
+        {
+          "code": "OPR",
+          "team": "Orlando Pirates",
+          "position": 2,
+          "played": 10,
+          "points": 28,
+          "goalDifference": 21
+        },
+        {
+          "code": "AMA",
+          "team": "AmaZulu",
+          "position": 3,
+          "played": 11,
+          "points": 26,
+          "goalDifference": 6
+        },
+        {
+          "code": "MIL",
+          "team": "Milford",
+          "position": 4,
+          "played": 12,
+          "points": 18,
+          "goalDifference": 2
+        },
+        {
+          "code": "KZC",
+          "team": "Kaizer Chiefs",
+          "position": 5,
+          "played": 11,
+          "points": 17,
+          "goalDifference": 4
+        },
+        {
+          "code": "SEK",
+          "team": "Sekhukhune United",
+          "position": 6,
+          "played": 11,
+          "points": 16,
+          "goalDifference": 0
+        },
+        {
+          "code": "CHP",
+          "team": "Chippa United",
+          "position": 7,
+          "played": 11,
+          "points": 14,
+          "goalDifference": -1
+        },
+        {
+          "code": "STL",
+          "team": "Stellenbosch",
+          "position": 8,
+          "played": 10,
+          "points": 13,
+          "goalDifference": 0
+        },
+        {
+          "code": "GDA",
+          "team": "Lamontville Golden Arrows",
+          "position": 9,
+          "played": 11,
+          "points": 11,
+          "goalDifference": -1
+        },
+        {
+          "code": "SIW",
+          "team": "Siwelele",
+          "position": 10,
+          "played": 11,
+          "points": 10,
+          "goalDifference": -5
+        },
+        {
+          "code": "DCI",
+          "team": "Durban City",
+          "position": 11,
+          "played": 11,
+          "points": 10,
+          "goalDifference": -5
+        },
+        {
+          "code": "KRU",
+          "team": "Kruger United",
+          "position": 12,
+          "played": 11,
+          "points": 10,
+          "goalDifference": -13
+        },
+        {
+          "code": "TSG",
+          "team": "TS Galaxy",
+          "position": 13,
+          "played": 11,
+          "points": 8,
+          "goalDifference": -6
+        },
+        {
+          "code": "MGA",
+          "team": "Marumo Gallants",
+          "position": 14,
+          "played": 11,
+          "points": 8,
+          "goalDifference": -8
+        },
+        {
+          "code": "PLK",
+          "team": "Polokwane City",
+          "position": 15,
+          "played": 11,
+          "points": 8,
+          "goalDifference": -8
+        },
+        {
+          "code": "RBA",
+          "team": "Richards Bay",
+          "position": 16,
+          "played": 11,
+          "points": 7,
+          "goalDifference": -11
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "capturedAt": "2026-12-12T05:54:21.683Z",
       "season": "2026-27",
       "standings": [
         {

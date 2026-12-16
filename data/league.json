@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:15:32.755Z",
+  "generatedAt": "2026-12-16T11:46:04.659Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -142,11 +142,11 @@
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Sekhukhune United",
-        "home": true,
-        "date": "2026-12-15",
-        "time": "19:30",
-        "venue": "Loftus Versfeld Stadium, Pretoria",
+        "opponent": "Stellenbosch",
+        "home": false,
+        "date": "2026-12-20",
+        "time": "15:30",
+        "venue": "DHL Cape Town Stadium, Cape Town",
         "certain": true
       }
     },
@@ -477,11 +477,11 @@
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Mamelodi Sundowns",
-        "home": false,
-        "date": "2026-12-15",
-        "time": "19:30",
-        "venue": "Loftus Versfeld Stadium, Pretoria",
+        "opponent": "Lamontville Golden Arrows",
+        "home": true,
+        "date": "2026-12-19",
+        "time": "15:30",
+        "venue": "Peter Mokaba Stadium, Polokwane",
         "certain": true
       }
     },
@@ -749,7 +749,7 @@
         "home": false,
         "date": "2026-12-20",
         "time": "15:30",
-        "venue": "Richards Bay Stadium, Richards Bay",
+        "venue": "Sugar Ray Xulu Stadium, Clermont",
         "certain": true
       }
     },
@@ -2896,7 +2896,7 @@
       "round": null,
       "date": "2026-12-20",
       "time": "15:30",
-      "venue": "Richards Bay Stadium, Richards Bay",
+      "venue": "Sugar Ray Xulu Stadium, Clermont",
       "postponed": false,
       "officialId": null,
       "note": null

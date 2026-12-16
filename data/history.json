@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:46:04.659Z",
+  "updatedAt": "2026-12-16T21:07:53.640Z",
   "snapshots": [
     {
       "date": "2026-09-11",
@@ -12963,7 +12963,7 @@
     },
     {
       "date": "2026-12-16",
-      "capturedAt": "2026-12-16T11:46:04.659Z",
+      "capturedAt": "2026-12-16T21:07:53.640Z",
       "season": "2026-27",
       "standings": [
         {
@@ -12975,20 +12975,20 @@
           "goalDifference": 25
         },
         {
+          "code": "OPR",
+          "team": "Orlando Pirates",
+          "position": 2,
+          "played": 11,
+          "points": 29,
+          "goalDifference": 21
+        },
+        {
           "code": "AMA",
           "team": "AmaZulu",
-          "position": 2,
+          "position": 3,
           "played": 12,
           "points": 29,
           "goalDifference": 7
-        },
-        {
-          "code": "OPR",
-          "team": "Orlando Pirates",
-          "position": 3,
-          "played": 10,
-          "points": 28,
-          "goalDifference": 21
         },
         {
           "code": "MIL",
@@ -13023,20 +13023,20 @@
           "goalDifference": 0
         },
         {
-          "code": "CHP",
-          "team": "Chippa United",
+          "code": "GDA",
+          "team": "Lamontville Golden Arrows",
           "position": 8,
           "played": 12,
           "points": 14,
-          "goalDifference": -2
+          "goalDifference": 0
         },
         {
-          "code": "GDA",
-          "team": "Lamontville Golden Arrows",
+          "code": "CHP",
+          "team": "Chippa United",
           "position": 9,
-          "played": 11,
-          "points": 11,
-          "goalDifference": -1
+          "played": 12,
+          "points": 14,
+          "goalDifference": -2
         },
         {
           "code": "SIW",
@@ -13082,16 +13082,16 @@
           "code": "PLK",
           "team": "Polokwane City",
           "position": 15,
-          "played": 11,
+          "played": 12,
           "points": 8,
-          "goalDifference": -8
+          "goalDifference": -9
         },
         {
           "code": "RBA",
           "team": "Richards Bay",
           "position": 16,
-          "played": 11,
-          "points": 7,
+          "played": 12,
+          "points": 8,
           "goalDifference": -11
         }
       ]

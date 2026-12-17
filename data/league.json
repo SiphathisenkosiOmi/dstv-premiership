@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T09:57:07.811Z",
+  "generatedAt": "2026-12-17T17:56:17.576Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -680,8 +680,8 @@
       "nextFixture": {
         "opponent": "Durban City",
         "home": false,
-        "date": "2026-12-20",
-        "time": "18:00",
+        "date": "2026-12-23",
+        "time": "19:30",
         "venue": "Chatsworth Stadium, Chatsworth",
         "certain": true
       }
@@ -948,8 +948,8 @@
       "nextFixture": {
         "opponent": "Chippa United",
         "home": true,
-        "date": "2026-12-20",
-        "time": "18:00",
+        "date": "2026-12-23",
+        "time": "19:30",
         "venue": "Chatsworth Stadium, Chatsworth",
         "certain": true
       }
@@ -2902,22 +2902,6 @@
       "note": null
     },
     {
-      "home": "DCI",
-      "away": "CHP",
-      "homeTeam": "Durban City",
-      "awayTeam": "Chippa United",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
-      "round": null,
-      "date": "2026-12-20",
-      "time": "18:00",
-      "venue": "Chatsworth Stadium, Chatsworth",
-      "postponed": false,
-      "officialId": null,
-      "note": null
-    },
-    {
       "home": "OPR",
       "away": "PLK",
       "homeTeam": "Orlando Pirates",
@@ -2929,6 +2913,22 @@
       "date": "2026-12-22",
       "time": "19:30",
       "venue": "Orlando Amstel Arena, Soweto",
+      "postponed": false,
+      "officialId": null,
+      "note": null
+    },
+    {
+      "home": "DCI",
+      "away": "CHP",
+      "homeTeam": "Durban City",
+      "awayTeam": "Chippa United",
+      "homeScore": null,
+      "awayScore": null,
+      "played": false,
+      "round": null,
+      "date": "2026-12-23",
+      "time": "19:30",
+      "venue": "Chatsworth Stadium, Chatsworth",
       "postponed": false,
       "officialId": null,
       "note": null

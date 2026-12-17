@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:47:43.369Z",
+  "generatedAt": "2026-12-17T09:57:07.811Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -2742,22 +2742,6 @@
       "note": null
     },
     {
-      "home": "MSU",
-      "away": "SEK",
-      "homeTeam": "Mamelodi Sundowns",
-      "awayTeam": "Sekhukhune United",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
-      "round": 13,
-      "date": "2026-12-15",
-      "time": "19:30",
-      "venue": "Loftus Versfeld Stadium, Pretoria",
-      "postponed": false,
-      "officialId": null,
-      "note": null
-    },
-    {
       "home": "STL",
       "away": "MIL",
       "homeTeam": "Stellenbosch",
@@ -3073,6 +3057,22 @@
       "date": "2027-01-10",
       "time": "18:00",
       "venue": "FNB Stadium, Johannesburg",
+      "postponed": false,
+      "officialId": null,
+      "note": null
+    },
+    {
+      "home": "MSU",
+      "away": "SEK",
+      "homeTeam": "Mamelodi Sundowns",
+      "awayTeam": "Sekhukhune United",
+      "homeScore": null,
+      "awayScore": null,
+      "played": false,
+      "round": 13,
+      "date": "2027-01-12",
+      "time": "19:30",
+      "venue": "Loftus Versfeld Stadium, Pretoria",
       "postponed": false,
       "officialId": null,
       "note": null

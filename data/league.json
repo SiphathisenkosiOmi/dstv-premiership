@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:18:44.712Z",
+  "generatedAt": "2026-12-19T15:03:04.638Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -285,87 +285,20 @@
       }
     },
     {
-      "code": "MIL",
-      "team": "Milford",
-      "article": "Milford F.C. (South Africa)",
-      "played": 13,
-      "won": 5,
-      "drawn": 4,
-      "lost": 4,
-      "goalsFor": 12,
-      "goalsAgainst": 10,
-      "goalDifference": 2,
-      "points": 19,
-      "pointsAdjustment": 0,
-      "note": null,
-      "position": 4,
-      "zone": null,
-      "zoneLabel": null,
-      "zoneColour": null,
-      "badge": "https://imageorigin.supersport.com/psl/clublogos/Milford%20FC.png",
-      "officialName": "Milford FC",
-      "form": [
-        {
-          "outcome": "W",
-          "opponent": "Lamontville Golden Arrows",
-          "score": "1-0",
-          "date": "2026-10-17",
-          "home": false
-        },
-        {
-          "outcome": "W",
-          "opponent": "Sekhukhune United",
-          "score": "1-0",
-          "date": "2026-10-31",
-          "home": true
-        },
-        {
-          "outcome": "L",
-          "opponent": "Kaizer Chiefs",
-          "score": "1-2",
-          "date": "2026-12-05",
-          "home": true
-        },
-        {
-          "outcome": "L",
-          "opponent": "AmaZulu",
-          "score": "0-1",
-          "date": "2026-12-09",
-          "home": false
-        },
-        {
-          "outcome": "D",
-          "opponent": "Stellenbosch",
-          "score": "0-0",
-          "date": "2026-12-15",
-          "home": false
-        }
-      ],
-      "formComplete": true,
-      "nextFixture": {
-        "opponent": "TS Galaxy",
-        "home": false,
-        "date": "2026-12-20",
-        "time": "15:30",
-        "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
-        "certain": true
-      }
-    },
-    {
       "code": "KZC",
       "team": "Kaizer Chiefs",
       "article": "Kaizer Chiefs F.C.",
-      "played": 12,
+      "played": 13,
       "won": 4,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 2,
       "goalsFor": 17,
       "goalsAgainst": 13,
       "goalDifference": 4,
-      "points": 18,
+      "points": 19,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 5,
+      "position": 4,
       "zone": null,
       "zoneLabel": null,
       "zoneColour": null,
@@ -419,20 +352,154 @@
       }
     },
     {
-      "code": "SEK",
-      "team": "Sekhukhune United",
-      "article": "Sekhukhune United F.C.",
-      "played": 11,
-      "won": 4,
+      "code": "MIL",
+      "team": "Milford",
+      "article": "Milford F.C. (South Africa)",
+      "played": 13,
+      "won": 5,
       "drawn": 4,
-      "lost": 3,
-      "goalsFor": 10,
+      "lost": 4,
+      "goalsFor": 12,
       "goalsAgainst": 10,
-      "goalDifference": 0,
-      "points": 16,
+      "goalDifference": 2,
+      "points": 19,
+      "pointsAdjustment": 0,
+      "note": null,
+      "position": 5,
+      "zone": null,
+      "zoneLabel": null,
+      "zoneColour": null,
+      "badge": "https://imageorigin.supersport.com/psl/clublogos/Milford%20FC.png",
+      "officialName": "Milford FC",
+      "form": [
+        {
+          "outcome": "W",
+          "opponent": "Lamontville Golden Arrows",
+          "score": "1-0",
+          "date": "2026-10-17",
+          "home": false
+        },
+        {
+          "outcome": "W",
+          "opponent": "Sekhukhune United",
+          "score": "1-0",
+          "date": "2026-10-31",
+          "home": true
+        },
+        {
+          "outcome": "L",
+          "opponent": "Kaizer Chiefs",
+          "score": "1-2",
+          "date": "2026-12-05",
+          "home": true
+        },
+        {
+          "outcome": "L",
+          "opponent": "AmaZulu",
+          "score": "0-1",
+          "date": "2026-12-09",
+          "home": false
+        },
+        {
+          "outcome": "D",
+          "opponent": "Stellenbosch",
+          "score": "0-0",
+          "date": "2026-12-15",
+          "home": false
+        }
+      ],
+      "formComplete": true,
+      "nextFixture": {
+        "opponent": "TS Galaxy",
+        "home": false,
+        "date": "2026-12-20",
+        "time": "15:30",
+        "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
+        "certain": true
+      }
+    },
+    {
+      "code": "GDA",
+      "team": "Lamontville Golden Arrows",
+      "article": "Lamontville Golden Arrows F.C.",
+      "played": 13,
+      "won": 4,
+      "drawn": 5,
+      "lost": 4,
+      "goalsFor": 8,
+      "goalsAgainst": 7,
+      "goalDifference": 1,
+      "points": 17,
       "pointsAdjustment": 0,
       "note": null,
       "position": 6,
+      "zone": null,
+      "zoneLabel": null,
+      "zoneColour": null,
+      "badge": "https://imageorigin.supersport.com/psl/clublogos/Golden%20Arrows.png",
+      "officialName": "Golden Arrows",
+      "form": [
+        {
+          "outcome": "L",
+          "opponent": "Milford",
+          "score": "0-1",
+          "date": "2026-10-17",
+          "home": true
+        },
+        {
+          "outcome": "L",
+          "opponent": "AmaZulu",
+          "score": "0-1",
+          "date": "2026-10-31",
+          "home": false
+        },
+        {
+          "outcome": "L",
+          "opponent": "Orlando Pirates",
+          "score": "0-2",
+          "date": "2026-11-24",
+          "home": false
+        },
+        {
+          "outcome": "W",
+          "opponent": "Kruger United",
+          "score": "3-0",
+          "date": "2026-12-05",
+          "home": true
+        },
+        {
+          "outcome": "W",
+          "opponent": "Polokwane City",
+          "score": "1-0",
+          "date": "2026-12-16",
+          "home": false
+        }
+      ],
+      "formComplete": true,
+      "nextFixture": {
+        "opponent": "Sekhukhune United",
+        "home": false,
+        "date": "2026-12-19",
+        "time": "15:30",
+        "venue": "Peter Mokaba Stadium, Polokwane",
+        "certain": true
+      }
+    },
+    {
+      "code": "SEK",
+      "team": "Sekhukhune United",
+      "article": "Sekhukhune United F.C.",
+      "played": 12,
+      "won": 4,
+      "drawn": 4,
+      "lost": 4,
+      "goalsFor": 10,
+      "goalsAgainst": 11,
+      "goalDifference": -1,
+      "points": 16,
+      "pointsAdjustment": 0,
+      "note": null,
+      "position": 7,
       "zone": null,
       "zoneLabel": null,
       "zoneColour": null,
@@ -499,7 +566,7 @@
       "points": 14,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 7,
+      "position": 8,
       "zone": null,
       "zoneLabel": null,
       "zoneColour": null,
@@ -549,73 +616,6 @@
         "date": "2026-12-20",
         "time": "15:30",
         "venue": "DHL Cape Town Stadium, Cape Town",
-        "certain": true
-      }
-    },
-    {
-      "code": "GDA",
-      "team": "Lamontville Golden Arrows",
-      "article": "Lamontville Golden Arrows F.C.",
-      "played": 12,
-      "won": 3,
-      "drawn": 5,
-      "lost": 4,
-      "goalsFor": 7,
-      "goalsAgainst": 7,
-      "goalDifference": 0,
-      "points": 14,
-      "pointsAdjustment": 0,
-      "note": null,
-      "position": 8,
-      "zone": null,
-      "zoneLabel": null,
-      "zoneColour": null,
-      "badge": "https://imageorigin.supersport.com/psl/clublogos/Golden%20Arrows.png",
-      "officialName": "Golden Arrows",
-      "form": [
-        {
-          "outcome": "L",
-          "opponent": "Milford",
-          "score": "0-1",
-          "date": "2026-10-17",
-          "home": true
-        },
-        {
-          "outcome": "L",
-          "opponent": "AmaZulu",
-          "score": "0-1",
-          "date": "2026-10-31",
-          "home": false
-        },
-        {
-          "outcome": "L",
-          "opponent": "Orlando Pirates",
-          "score": "0-2",
-          "date": "2026-11-24",
-          "home": false
-        },
-        {
-          "outcome": "W",
-          "opponent": "Kruger United",
-          "score": "3-0",
-          "date": "2026-12-05",
-          "home": true
-        },
-        {
-          "outcome": "W",
-          "opponent": "Polokwane City",
-          "score": "1-0",
-          "date": "2026-12-16",
-          "home": false
-        }
-      ],
-      "formComplete": true,
-      "nextFixture": {
-        "opponent": "Sekhukhune United",
-        "home": false,
-        "date": "2026-12-19",
-        "time": "15:30",
-        "venue": "Peter Mokaba Stadium, Polokwane",
         "certain": true
       }
     },
@@ -687,87 +687,20 @@
       }
     },
     {
-      "code": "SIW",
-      "team": "Siwelele",
-      "article": "Siwelele F.C.",
-      "played": 12,
-      "won": 2,
-      "drawn": 5,
-      "lost": 5,
-      "goalsFor": 12,
-      "goalsAgainst": 17,
-      "goalDifference": -5,
-      "points": 11,
-      "pointsAdjustment": 0,
-      "note": null,
-      "position": 10,
-      "zone": null,
-      "zoneLabel": null,
-      "zoneColour": null,
-      "badge": "https://imageorigin.supersport.com/psl/clublogos/Siwelele.png",
-      "officialName": "Siwelele",
-      "form": [
-        {
-          "outcome": "W",
-          "opponent": "Polokwane City",
-          "score": "1-0",
-          "date": "2026-10-18",
-          "home": true
-        },
-        {
-          "outcome": "L",
-          "opponent": "Marumo Gallants",
-          "score": "2-3",
-          "date": "2026-10-30",
-          "home": false
-        },
-        {
-          "outcome": "D",
-          "opponent": "Sekhukhune United",
-          "score": "0-0",
-          "date": "2026-11-29",
-          "home": false
-        },
-        {
-          "outcome": "W",
-          "opponent": "Durban City",
-          "score": "2-0",
-          "date": "2026-12-08",
-          "home": true
-        },
-        {
-          "outcome": "D",
-          "opponent": "Kruger United",
-          "score": "1-1",
-          "date": "2026-12-15",
-          "home": false
-        }
-      ],
-      "formComplete": true,
-      "nextFixture": {
-        "opponent": "Richards Bay",
-        "home": false,
-        "date": "2026-12-20",
-        "time": "15:30",
-        "venue": "Sugar Ray Xulu Stadium, Clermont",
-        "certain": true
-      }
-    },
-    {
       "code": "MGA",
       "team": "Marumo Gallants",
       "article": "Marumo Gallants F.C.",
-      "played": 12,
+      "played": 13,
       "won": 3,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 7,
       "goalsFor": 12,
       "goalsAgainst": 18,
       "goalDifference": -6,
-      "points": 11,
+      "points": 12,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 11,
+      "position": 10,
       "zone": null,
       "zoneLabel": null,
       "zoneColour": null,
@@ -817,6 +750,73 @@
         "date": "2026-12-19",
         "time": "15:30",
         "venue": "Royal Bafokeng Stadium, Rustenburg",
+        "certain": true
+      }
+    },
+    {
+      "code": "SIW",
+      "team": "Siwelele",
+      "article": "Siwelele F.C.",
+      "played": 12,
+      "won": 2,
+      "drawn": 5,
+      "lost": 5,
+      "goalsFor": 12,
+      "goalsAgainst": 17,
+      "goalDifference": -5,
+      "points": 11,
+      "pointsAdjustment": 0,
+      "note": null,
+      "position": 11,
+      "zone": null,
+      "zoneLabel": null,
+      "zoneColour": null,
+      "badge": "https://imageorigin.supersport.com/psl/clublogos/Siwelele.png",
+      "officialName": "Siwelele",
+      "form": [
+        {
+          "outcome": "W",
+          "opponent": "Polokwane City",
+          "score": "1-0",
+          "date": "2026-10-18",
+          "home": true
+        },
+        {
+          "outcome": "L",
+          "opponent": "Marumo Gallants",
+          "score": "2-3",
+          "date": "2026-10-30",
+          "home": false
+        },
+        {
+          "outcome": "D",
+          "opponent": "Sekhukhune United",
+          "score": "0-0",
+          "date": "2026-11-29",
+          "home": false
+        },
+        {
+          "outcome": "W",
+          "opponent": "Durban City",
+          "score": "2-0",
+          "date": "2026-12-08",
+          "home": true
+        },
+        {
+          "outcome": "D",
+          "opponent": "Kruger United",
+          "score": "1-1",
+          "date": "2026-12-15",
+          "home": false
+        }
+      ],
+      "formComplete": true,
+      "nextFixture": {
+        "opponent": "Richards Bay",
+        "home": false,
+        "date": "2026-12-20",
+        "time": "15:30",
+        "venue": "Sugar Ray Xulu Stadium, Clermont",
         "certain": true
       }
     },

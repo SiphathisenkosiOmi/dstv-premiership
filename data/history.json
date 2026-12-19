@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:03:04.638Z",
+  "updatedAt": "2026-12-19T19:07:57.861Z",
   "snapshots": [
     {
       "date": "2026-09-11",
@@ -13368,7 +13368,7 @@
     },
     {
       "date": "2026-12-19",
-      "capturedAt": "2026-12-19T15:03:04.638Z",
+      "capturedAt": "2026-12-19T19:07:57.861Z",
       "season": "2026-27",
       "standings": [
         {
@@ -13417,7 +13417,7 @@
           "position": 6,
           "played": 13,
           "points": 17,
-          "goalDifference": 1
+          "goalDifference": 2
         },
         {
           "code": "SEK",
@@ -13425,7 +13425,7 @@
           "position": 7,
           "played": 12,
           "points": 16,
-          "goalDifference": -1
+          "goalDifference": -2
         },
         {
           "code": "STL",

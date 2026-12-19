@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:03:04.638Z",
+  "generatedAt": "2026-12-19T19:07:57.861Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -54,7 +54,7 @@
   "coverage": {
     "teams": 16,
     "matchesKnown": 240,
-    "matchesPlayed": 95,
+    "matchesPlayed": 97,
     "matchesWithKickoff": 240,
     "upcomingWithoutKickoff": 0,
     "officialLogApplied": true,
@@ -278,8 +278,8 @@
       "nextFixture": {
         "opponent": "Kruger United",
         "home": true,
-        "date": "2026-12-19",
-        "time": "18:00",
+        "date": "2026-12-20",
+        "time": "11:00",
         "venue": "Moses Mabhida Stadium, Durban",
         "certain": true
       }
@@ -305,13 +305,6 @@
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Kaizer%20Chiefs.png",
       "officialName": "Kaizer Chiefs",
       "form": [
-        {
-          "outcome": "D",
-          "opponent": "Stellenbosch",
-          "score": "1-1",
-          "date": "2026-10-13",
-          "home": true
-        },
         {
           "outcome": "L",
           "opponent": "Orlando Pirates",
@@ -339,15 +332,22 @@
           "score": "1-1",
           "date": "2026-12-15",
           "home": true
+        },
+        {
+          "outcome": "D",
+          "opponent": "Marumo Gallants",
+          "score": "0-0",
+          "date": "2026-12-19",
+          "home": false
         }
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Marumo Gallants",
-        "home": false,
-        "date": "2026-12-19",
-        "time": "15:30",
-        "venue": "Royal Bafokeng Stadium, Rustenburg",
+        "opponent": "Durban City",
+        "home": true,
+        "date": "2027-01-05",
+        "time": "18:00",
+        "venue": "FNB Stadium, Johannesburg",
         "certain": true
       }
     },
@@ -426,9 +426,9 @@
       "won": 4,
       "drawn": 5,
       "lost": 4,
-      "goalsFor": 8,
+      "goalsFor": 9,
       "goalsAgainst": 7,
-      "goalDifference": 1,
+      "goalDifference": 2,
       "points": 17,
       "pointsAdjustment": 0,
       "note": null,
@@ -439,13 +439,6 @@
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Golden%20Arrows.png",
       "officialName": "Golden Arrows",
       "form": [
-        {
-          "outcome": "L",
-          "opponent": "Milford",
-          "score": "0-1",
-          "date": "2026-10-17",
-          "home": true
-        },
         {
           "outcome": "L",
           "opponent": "AmaZulu",
@@ -473,15 +466,22 @@
           "score": "1-0",
           "date": "2026-12-16",
           "home": false
+        },
+        {
+          "outcome": "W",
+          "opponent": "Sekhukhune United",
+          "score": "2-0",
+          "date": "2026-12-19",
+          "home": false
         }
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Sekhukhune United",
-        "home": false,
-        "date": "2026-12-19",
-        "time": "15:30",
-        "venue": "Peter Mokaba Stadium, Polokwane",
+        "opponent": "Richards Bay",
+        "home": true,
+        "date": "2027-01-09",
+        "time": "18:00",
+        "venue": "King Goodwill Zwelithini Stadium, Durban",
         "certain": true
       }
     },
@@ -494,8 +494,8 @@
       "drawn": 4,
       "lost": 4,
       "goalsFor": 10,
-      "goalsAgainst": 11,
-      "goalDifference": -1,
+      "goalsAgainst": 12,
+      "goalDifference": -2,
       "points": 16,
       "pointsAdjustment": 0,
       "note": null,
@@ -506,13 +506,6 @@
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Sekhukhune%20United.png",
       "officialName": "Sekhukhune United",
       "form": [
-        {
-          "outcome": "W",
-          "opponent": "Richards Bay",
-          "score": "3-2",
-          "date": "2026-09-19",
-          "home": false
-        },
         {
           "outcome": "W",
           "opponent": "Marumo Gallants",
@@ -540,15 +533,22 @@
           "score": "1-1",
           "date": "2026-12-05",
           "home": true
+        },
+        {
+          "outcome": "L",
+          "opponent": "Lamontville Golden Arrows",
+          "score": "0-2",
+          "date": "2026-12-19",
+          "home": true
         }
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Lamontville Golden Arrows",
-        "home": true,
-        "date": "2026-12-19",
+        "opponent": "Kruger United",
+        "home": false,
+        "date": "2027-01-09",
         "time": "15:30",
-        "venue": "Peter Mokaba Stadium, Polokwane",
+        "venue": "Mbombela Stadium, Nelspruit",
         "certain": true
       }
     },
@@ -708,13 +708,6 @@
       "officialName": "Marumo Gallants",
       "form": [
         {
-          "outcome": "L",
-          "opponent": "Sekhukhune United",
-          "score": "1-2",
-          "date": "2026-10-17",
-          "home": false
-        },
-        {
           "outcome": "W",
           "opponent": "Siwelele",
           "score": "3-2",
@@ -741,15 +734,22 @@
           "score": "2-0",
           "date": "2026-12-15",
           "home": false
+        },
+        {
+          "outcome": "D",
+          "opponent": "Kaizer Chiefs",
+          "score": "0-0",
+          "date": "2026-12-19",
+          "home": true
         }
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Kaizer Chiefs",
-        "home": true,
-        "date": "2026-12-19",
-        "time": "15:30",
-        "venue": "Royal Bafokeng Stadium, Rustenburg",
+        "opponent": "Milford",
+        "home": false,
+        "date": "2027-01-08",
+        "time": "19:30",
+        "venue": "Richards Bay Stadium, Richards Bay",
         "certain": true
       }
     },
@@ -881,8 +881,8 @@
       "nextFixture": {
         "opponent": "AmaZulu",
         "home": false,
-        "date": "2026-12-19",
-        "time": "18:00",
+        "date": "2026-12-20",
+        "time": "11:00",
         "venue": "Moses Mabhida Stadium, Durban",
         "certain": true
       }
@@ -2810,15 +2810,15 @@
       "away": "KZC",
       "homeTeam": "Marumo Gallants",
       "awayTeam": "Kaizer Chiefs",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
+      "homeScore": 0,
+      "awayScore": 0,
+      "played": true,
       "round": 14,
       "date": "2026-12-19",
       "time": "15:30",
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674085",
       "note": null
     },
     {
@@ -2826,15 +2826,15 @@
       "away": "GDA",
       "homeTeam": "Sekhukhune United",
       "awayTeam": "Lamontville Golden Arrows",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
+      "homeScore": 0,
+      "awayScore": 2,
+      "played": true,
       "round": 14,
       "date": "2026-12-19",
       "time": "15:30",
       "venue": "Peter Mokaba Stadium, Polokwane",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674086",
       "note": null
     },
     {
@@ -2846,8 +2846,8 @@
       "awayScore": null,
       "played": false,
       "round": 14,
-      "date": "2026-12-19",
-      "time": "18:00",
+      "date": "2026-12-20",
+      "time": "11:00",
       "venue": "Moses Mabhida Stadium, Durban",
       "postponed": false,
       "officialId": null,

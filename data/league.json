@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:26:31.019Z",
+  "generatedAt": "2026-12-20T19:21:38.356Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -54,7 +54,7 @@
   "coverage": {
     "teams": 16,
     "matchesKnown": 240,
-    "matchesPlayed": 98,
+    "matchesPlayed": 100,
     "matchesWithKickoff": 240,
     "upcomingWithoutKickoff": 0,
     "officialLogApplied": true,
@@ -285,6 +285,73 @@
       }
     },
     {
+      "code": "MIL",
+      "team": "Milford",
+      "article": "Milford F.C. (South Africa)",
+      "played": 14,
+      "won": 6,
+      "drawn": 4,
+      "lost": 4,
+      "goalsFor": 13,
+      "goalsAgainst": 10,
+      "goalDifference": 3,
+      "points": 22,
+      "pointsAdjustment": 0,
+      "note": null,
+      "position": 4,
+      "zone": null,
+      "zoneLabel": null,
+      "zoneColour": null,
+      "badge": "https://imageorigin.supersport.com/psl/clublogos/Milford%20FC.png",
+      "officialName": "Milford FC",
+      "form": [
+        {
+          "outcome": "W",
+          "opponent": "Sekhukhune United",
+          "score": "1-0",
+          "date": "2026-10-31",
+          "home": true
+        },
+        {
+          "outcome": "L",
+          "opponent": "Kaizer Chiefs",
+          "score": "1-2",
+          "date": "2026-12-05",
+          "home": true
+        },
+        {
+          "outcome": "L",
+          "opponent": "AmaZulu",
+          "score": "0-1",
+          "date": "2026-12-09",
+          "home": false
+        },
+        {
+          "outcome": "D",
+          "opponent": "Stellenbosch",
+          "score": "0-0",
+          "date": "2026-12-15",
+          "home": false
+        },
+        {
+          "outcome": "W",
+          "opponent": "TS Galaxy",
+          "score": "1-0",
+          "date": "2026-12-20",
+          "home": false
+        }
+      ],
+      "formComplete": true,
+      "nextFixture": {
+        "opponent": "Marumo Gallants",
+        "home": true,
+        "date": "2027-01-08",
+        "time": "19:30",
+        "venue": "Richards Bay Stadium, Richards Bay",
+        "certain": true
+      }
+    },
+    {
       "code": "KZC",
       "team": "Kaizer Chiefs",
       "article": "Kaizer Chiefs F.C.",
@@ -298,7 +365,7 @@
       "points": 19,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 4,
+      "position": 5,
       "zone": null,
       "zoneLabel": null,
       "zoneColour": null,
@@ -348,73 +415,6 @@
         "date": "2027-01-05",
         "time": "18:00",
         "venue": "FNB Stadium, Johannesburg",
-        "certain": true
-      }
-    },
-    {
-      "code": "MIL",
-      "team": "Milford",
-      "article": "Milford F.C. (South Africa)",
-      "played": 13,
-      "won": 5,
-      "drawn": 4,
-      "lost": 4,
-      "goalsFor": 12,
-      "goalsAgainst": 10,
-      "goalDifference": 2,
-      "points": 19,
-      "pointsAdjustment": 0,
-      "note": null,
-      "position": 5,
-      "zone": null,
-      "zoneLabel": null,
-      "zoneColour": null,
-      "badge": "https://imageorigin.supersport.com/psl/clublogos/Milford%20FC.png",
-      "officialName": "Milford FC",
-      "form": [
-        {
-          "outcome": "W",
-          "opponent": "Lamontville Golden Arrows",
-          "score": "1-0",
-          "date": "2026-10-17",
-          "home": false
-        },
-        {
-          "outcome": "W",
-          "opponent": "Sekhukhune United",
-          "score": "1-0",
-          "date": "2026-10-31",
-          "home": true
-        },
-        {
-          "outcome": "L",
-          "opponent": "Kaizer Chiefs",
-          "score": "1-2",
-          "date": "2026-12-05",
-          "home": true
-        },
-        {
-          "outcome": "L",
-          "opponent": "AmaZulu",
-          "score": "0-1",
-          "date": "2026-12-09",
-          "home": false
-        },
-        {
-          "outcome": "D",
-          "opponent": "Stellenbosch",
-          "score": "0-0",
-          "date": "2026-12-15",
-          "home": false
-        }
-      ],
-      "formComplete": true,
-      "nextFixture": {
-        "opponent": "TS Galaxy",
-        "home": false,
-        "date": "2026-12-20",
-        "time": "15:30",
-        "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
         "certain": true
       }
     },
@@ -757,13 +757,13 @@
       "code": "SIW",
       "team": "Siwelele",
       "article": "Siwelele F.C.",
-      "played": 12,
+      "played": 13,
       "won": 2,
       "drawn": 5,
-      "lost": 5,
+      "lost": 6,
       "goalsFor": 12,
-      "goalsAgainst": 17,
-      "goalDifference": -5,
+      "goalsAgainst": 19,
+      "goalDifference": -7,
       "points": 11,
       "pointsAdjustment": 0,
       "note": null,
@@ -774,13 +774,6 @@
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Siwelele.png",
       "officialName": "Siwelele",
       "form": [
-        {
-          "outcome": "W",
-          "opponent": "Polokwane City",
-          "score": "1-0",
-          "date": "2026-10-18",
-          "home": true
-        },
         {
           "outcome": "L",
           "opponent": "Marumo Gallants",
@@ -808,15 +801,89 @@
           "score": "1-1",
           "date": "2026-12-15",
           "home": false
+        },
+        {
+          "outcome": "L",
+          "opponent": "Richards Bay",
+          "score": "0-2",
+          "date": "2026-12-20",
+          "home": false
         }
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Richards Bay",
-        "home": false,
-        "date": "2026-12-20",
+        "opponent": "Stellenbosch",
+        "home": true,
+        "date": "2027-01-10",
         "time": "15:30",
-        "venue": "Sugar Ray Xulu Stadium, Clermont",
+        "venue": "Dr Molemela Stadium, Bloemfontein",
+        "certain": true
+      }
+    },
+    {
+      "code": "RBA",
+      "team": "Richards Bay",
+      "article": "Richards Bay F.C.",
+      "played": 13,
+      "won": 2,
+      "drawn": 5,
+      "lost": 6,
+      "goalsFor": 15,
+      "goalsAgainst": 24,
+      "goalDifference": -9,
+      "points": 11,
+      "pointsAdjustment": 0,
+      "note": null,
+      "position": 12,
+      "zone": null,
+      "zoneLabel": null,
+      "zoneColour": null,
+      "badge": "https://imageorigin.supersport.com/psl/clublogos/Richards%20Bay.png",
+      "officialName": "Richards Bay",
+      "form": [
+        {
+          "outcome": "L",
+          "opponent": "Kruger United",
+          "score": "1-3",
+          "date": "2026-10-31",
+          "home": false
+        },
+        {
+          "outcome": "W",
+          "opponent": "Marumo Gallants",
+          "score": "1-0",
+          "date": "2026-11-29",
+          "home": false
+        },
+        {
+          "outcome": "D",
+          "opponent": "TS Galaxy",
+          "score": "1-1",
+          "date": "2026-12-06",
+          "home": false
+        },
+        {
+          "outcome": "D",
+          "opponent": "Orlando Pirates",
+          "score": "0-0",
+          "date": "2026-12-16",
+          "home": true
+        },
+        {
+          "outcome": "W",
+          "opponent": "Siwelele",
+          "score": "2-0",
+          "date": "2026-12-20",
+          "home": true
+        }
+      ],
+      "formComplete": true,
+      "nextFixture": {
+        "opponent": "Lamontville Golden Arrows",
+        "home": false,
+        "date": "2027-01-09",
+        "time": "18:00",
+        "venue": "King Goodwill Zwelithini Stadium, Durban",
         "certain": true
       }
     },
@@ -834,7 +901,7 @@
       "points": 11,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 12,
+      "position": 13,
       "zone": null,
       "zoneLabel": null,
       "zoneColour": null,
@@ -901,7 +968,7 @@
       "points": 10,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 13,
+      "position": 14,
       "zone": null,
       "zoneLabel": null,
       "zoneColour": null,
@@ -958,30 +1025,23 @@
       "code": "TSG",
       "team": "TS Galaxy",
       "article": "TS Galaxy F.C.",
-      "played": 12,
+      "played": 13,
       "won": 1,
       "drawn": 6,
-      "lost": 5,
+      "lost": 6,
       "goalsFor": 9,
-      "goalsAgainst": 15,
-      "goalDifference": -6,
+      "goalsAgainst": 16,
+      "goalDifference": -7,
       "points": 9,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 14,
-      "zone": null,
-      "zoneLabel": null,
-      "zoneColour": null,
+      "position": 15,
+      "zone": "POT",
+      "zoneLabel": "Qualification for Playoffs",
+      "zoneColour": "#e67e22",
       "badge": "https://imageorigin.supersport.com/psl/clublogos/TS%20Galaxy.png",
       "officialName": "TS Galaxy",
       "form": [
-        {
-          "outcome": "L",
-          "opponent": "Orlando Pirates",
-          "score": "0-3",
-          "date": "2026-10-13",
-          "home": false
-        },
         {
           "outcome": "D",
           "opponent": "Polokwane City",
@@ -1009,15 +1069,22 @@
           "score": "1-1",
           "date": "2026-12-15",
           "home": false
+        },
+        {
+          "outcome": "L",
+          "opponent": "Milford",
+          "score": "0-1",
+          "date": "2026-12-20",
+          "home": true
         }
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Milford",
-        "home": true,
-        "date": "2026-12-20",
+        "opponent": "AmaZulu",
+        "home": false,
+        "date": "2027-01-10",
         "time": "15:30",
-        "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
+        "venue": "Moses Mabhida Stadium, Durban",
         "certain": true
       }
     },
@@ -1035,10 +1102,10 @@
       "points": 8,
       "pointsAdjustment": 0,
       "note": null,
-      "position": 15,
-      "zone": "POT",
-      "zoneLabel": "Qualification for Playoffs",
-      "zoneColour": "#e67e22",
+      "position": 16,
+      "zone": "REL",
+      "zoneLabel": "Relegation to National First Division",
+      "zoneColour": "#e74c3c",
       "badge": "https://imageorigin.supersport.com/psl/clublogos/Polokwane%20City.png",
       "officialName": "Polokwane City",
       "form": [
@@ -1085,73 +1152,6 @@
         "date": "2026-12-22",
         "time": "19:30",
         "venue": "Orlando Amstel Arena, Soweto",
-        "certain": true
-      }
-    },
-    {
-      "code": "RBA",
-      "team": "Richards Bay",
-      "article": "Richards Bay F.C.",
-      "played": 12,
-      "won": 1,
-      "drawn": 5,
-      "lost": 6,
-      "goalsFor": 13,
-      "goalsAgainst": 24,
-      "goalDifference": -11,
-      "points": 8,
-      "pointsAdjustment": 0,
-      "note": null,
-      "position": 16,
-      "zone": "REL",
-      "zoneLabel": "Relegation to National First Division",
-      "zoneColour": "#e74c3c",
-      "badge": "https://imageorigin.supersport.com/psl/clublogos/Richards%20Bay.png",
-      "officialName": "Richards Bay",
-      "form": [
-        {
-          "outcome": "L",
-          "opponent": "Mamelodi Sundowns",
-          "score": "1-4",
-          "date": "2026-10-13",
-          "home": true
-        },
-        {
-          "outcome": "L",
-          "opponent": "Kruger United",
-          "score": "1-3",
-          "date": "2026-10-31",
-          "home": false
-        },
-        {
-          "outcome": "W",
-          "opponent": "Marumo Gallants",
-          "score": "1-0",
-          "date": "2026-11-29",
-          "home": false
-        },
-        {
-          "outcome": "D",
-          "opponent": "TS Galaxy",
-          "score": "1-1",
-          "date": "2026-12-06",
-          "home": false
-        },
-        {
-          "outcome": "D",
-          "opponent": "Orlando Pirates",
-          "score": "0-0",
-          "date": "2026-12-16",
-          "home": true
-        }
-      ],
-      "formComplete": true,
-      "nextFixture": {
-        "opponent": "Siwelele",
-        "home": true,
-        "date": "2026-12-20",
-        "time": "15:30",
-        "venue": "Sugar Ray Xulu Stadium, Clermont",
         "certain": true
       }
     }
@@ -2874,15 +2874,15 @@
       "away": "SIW",
       "homeTeam": "Richards Bay",
       "awayTeam": "Siwelele",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
+      "homeScore": 2,
+      "awayScore": 0,
+      "played": true,
       "round": null,
       "date": "2026-12-20",
       "time": "15:30",
       "venue": "Sugar Ray Xulu Stadium, Clermont",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674082",
       "note": null
     },
     {
@@ -2890,15 +2890,15 @@
       "away": "MIL",
       "homeTeam": "TS Galaxy",
       "awayTeam": "Milford",
-      "homeScore": null,
-      "awayScore": null,
-      "played": false,
+      "homeScore": 0,
+      "awayScore": 1,
+      "played": true,
       "round": null,
       "date": "2026-12-20",
       "time": "15:30",
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "postponed": false,
-      "officialId": null,
+      "officialId": "2674088",
       "note": null
     },
     {

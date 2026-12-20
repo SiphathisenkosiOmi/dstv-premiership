@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:26:31.019Z",
+  "updatedAt": "2026-12-20T19:21:38.356Z",
   "snapshots": [
     {
       "date": "2026-09-11",
@@ -13503,7 +13503,7 @@
     },
     {
       "date": "2026-12-20",
-      "capturedAt": "2026-12-20T12:26:31.019Z",
+      "capturedAt": "2026-12-20T19:21:38.356Z",
       "season": "2026-27",
       "standings": [
         {
@@ -13531,20 +13531,20 @@
           "goalDifference": 21
         },
         {
-          "code": "KZC",
-          "team": "Kaizer Chiefs",
-          "position": 4,
-          "played": 13,
-          "points": 19,
-          "goalDifference": 4
-        },
-        {
           "code": "MIL",
           "team": "Milford",
+          "position": 4,
+          "played": 14,
+          "points": 22,
+          "goalDifference": 3
+        },
+        {
+          "code": "KZC",
+          "team": "Kaizer Chiefs",
           "position": 5,
           "played": 13,
           "points": 19,
-          "goalDifference": 2
+          "goalDifference": 4
         },
         {
           "code": "GDA",
@@ -13590,14 +13590,22 @@
           "code": "SIW",
           "team": "Siwelele",
           "position": 11,
-          "played": 12,
+          "played": 13,
           "points": 11,
-          "goalDifference": -5
+          "goalDifference": -7
+        },
+        {
+          "code": "RBA",
+          "team": "Richards Bay",
+          "position": 12,
+          "played": 13,
+          "points": 11,
+          "goalDifference": -9
         },
         {
           "code": "KRU",
           "team": "Kruger United",
-          "position": 12,
+          "position": 13,
           "played": 13,
           "points": 11,
           "goalDifference": -14
@@ -13605,7 +13613,7 @@
         {
           "code": "DCI",
           "team": "Durban City",
-          "position": 13,
+          "position": 14,
           "played": 12,
           "points": 10,
           "goalDifference": -7
@@ -13613,26 +13621,18 @@
         {
           "code": "TSG",
           "team": "TS Galaxy",
-          "position": 14,
-          "played": 12,
+          "position": 15,
+          "played": 13,
           "points": 9,
-          "goalDifference": -6
+          "goalDifference": -7
         },
         {
           "code": "PLK",
           "team": "Polokwane City",
-          "position": 15,
-          "played": 12,
-          "points": 8,
-          "goalDifference": -9
-        },
-        {
-          "code": "RBA",
-          "team": "Richards Bay",
           "position": 16,
           "played": 12,
           "points": 8,
-          "goalDifference": -11
+          "goalDifference": -9
         }
       ]
     }

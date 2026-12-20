@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:09:32.842Z",
+  "updatedAt": "2026-12-20T12:26:31.019Z",
   "snapshots": [
     {
       "date": "2026-09-11",
@@ -13503,7 +13503,7 @@
     },
     {
       "date": "2026-12-20",
-      "capturedAt": "2026-12-20T05:09:32.842Z",
+      "capturedAt": "2026-12-20T12:26:31.019Z",
       "season": "2026-27",
       "standings": [
         {
@@ -13515,20 +13515,20 @@
           "goalDifference": 25
         },
         {
+          "code": "AMA",
+          "team": "AmaZulu",
+          "position": 2,
+          "played": 13,
+          "points": 32,
+          "goalDifference": 8
+        },
+        {
           "code": "OPR",
           "team": "Orlando Pirates",
-          "position": 2,
+          "position": 3,
           "played": 11,
           "points": 29,
           "goalDifference": 21
-        },
-        {
-          "code": "AMA",
-          "team": "AmaZulu",
-          "position": 3,
-          "played": 12,
-          "points": 29,
-          "goalDifference": 7
         },
         {
           "code": "KZC",
@@ -13598,9 +13598,9 @@
           "code": "KRU",
           "team": "Kruger United",
           "position": 12,
-          "played": 12,
+          "played": 13,
           "points": 11,
-          "goalDifference": -13
+          "goalDifference": -14
         },
         {
           "code": "DCI",

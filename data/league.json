@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:21:38.356Z",
+  "generatedAt": "2026-12-21T00:25:16.354Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -142,11 +142,11 @@
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Stellenbosch",
-        "home": false,
-        "date": "2026-12-20",
-        "time": "15:30",
-        "venue": "DHL Cape Town Stadium, Cape Town",
+        "opponent": "Orlando Pirates",
+        "home": true,
+        "date": "2027-01-05",
+        "time": "19:30",
+        "venue": "Loftus Versfeld Stadium, Pretoria",
         "certain": true
       }
     },
@@ -611,11 +611,11 @@
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Mamelodi Sundowns",
-        "home": true,
-        "date": "2026-12-20",
+        "opponent": "Siwelele",
+        "home": false,
+        "date": "2027-01-10",
         "time": "15:30",
-        "venue": "DHL Cape Town Stadium, Cape Town",
+        "venue": "Dr Molemela Stadium, Bloemfontein",
         "certain": true
       }
     },

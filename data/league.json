@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:22:49.803Z",
+  "generatedAt": "2026-12-23T01:26:13.893Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -276,11 +276,11 @@
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Polokwane City",
-        "home": true,
-        "date": "2026-12-22",
+        "opponent": "Mamelodi Sundowns",
+        "home": false,
+        "date": "2027-01-05",
         "time": "19:30",
-        "venue": "Orlando Amstel Arena, Soweto",
+        "venue": "Loftus Versfeld Stadium, Pretoria",
         "certain": true
       }
     },
@@ -1147,11 +1147,11 @@
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Orlando Pirates",
-        "home": false,
-        "date": "2026-12-22",
-        "time": "19:30",
-        "venue": "Orlando Amstel Arena, Soweto",
+        "opponent": "Chippa United",
+        "home": true,
+        "date": "2027-01-09",
+        "time": "15:30",
+        "venue": "Old Peter Mokaba Stadium, Polokwane",
         "certain": true
       }
     }

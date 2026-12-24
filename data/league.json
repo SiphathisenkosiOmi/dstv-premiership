@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T19:02:38.349Z",
+  "generatedAt": "2026-12-24T01:30:13.425Z",
   "season": {
     "label": "2026-27",
     "display": "2026/27",
@@ -678,11 +678,11 @@
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Durban City",
+        "opponent": "Polokwane City",
         "home": false,
-        "date": "2026-12-23",
-        "time": "19:30",
-        "venue": "Chatsworth Stadium, Chatsworth",
+        "date": "2027-01-09",
+        "time": "15:30",
+        "venue": "Old Peter Mokaba Stadium, Polokwane",
         "certain": true
       }
     },
@@ -1013,11 +1013,11 @@
       ],
       "formComplete": true,
       "nextFixture": {
-        "opponent": "Chippa United",
-        "home": true,
-        "date": "2026-12-23",
-        "time": "19:30",
-        "venue": "Chatsworth Stadium, Chatsworth",
+        "opponent": "Kaizer Chiefs",
+        "home": false,
+        "date": "2027-01-05",
+        "time": "18:00",
+        "venue": "FNB Stadium, Johannesburg",
         "certain": true
       }
     },
